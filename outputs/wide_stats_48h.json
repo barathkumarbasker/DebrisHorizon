@@ -1,0 +1,4018 @@
+{
+  "generated_at_utc": "2026-12-18T15:34:26.207200+00:00",
+  "thresholds_km": {
+    "high": 100.0,
+    "medium": 500.0,
+    "low": 2500.0
+  },
+  "stats": {
+    "assets_loaded": 4,
+    "debris_loaded": 100,
+    "assets_skipped_all_err": 0,
+    "debris_skipped_all_err": 0,
+    "sgp4_step_errors": 153,
+    "pairs_evaluated": 400
+  },
+  "alerts": [
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-5177",
+      "debris_norad_id": 54090,
+      "tca_utc": "2026-12-19T02:30:00+00:00",
+      "min_dist_km": 159.385,
+      "rel_speed_km_s": 0.335,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-2033",
+      "debris_norad_id": 47650,
+      "tca_utc": "2026-12-18T20:25:00+00:00",
+      "min_dist_km": 173.798,
+      "rel_speed_km_s": 1.027,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4548",
+      "debris_norad_id": 53431,
+      "tca_utc": "2026-12-18T16:00:00+00:00",
+      "min_dist_km": 180.053,
+      "rel_speed_km_s": 10.392,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1356",
+      "debris_norad_id": 45564,
+      "tca_utc": "2026-12-19T07:15:00+00:00",
+      "min_dist_km": 186.929,
+      "rel_speed_km_s": 0.572,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3052",
+      "debris_norad_id": 49165,
+      "tca_utc": "2026-12-18T16:55:00+00:00",
+      "min_dist_km": 188.688,
+      "rel_speed_km_s": 13.417,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4410",
+      "debris_norad_id": 53204,
+      "tca_utc": "2026-12-19T01:15:00+00:00",
+      "min_dist_km": 219.839,
+      "rel_speed_km_s": 7.879,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4137",
+      "debris_norad_id": 53031,
+      "tca_utc": "2026-12-19T18:15:00+00:00",
+      "min_dist_km": 231.052,
+      "rel_speed_km_s": 8.708,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4409",
+      "debris_norad_id": 53203,
+      "tca_utc": "2026-12-19T20:35:00+00:00",
+      "min_dist_km": 233.919,
+      "rel_speed_km_s": 8.305,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1304",
+      "debris_norad_id": 45376,
+      "tca_utc": "2026-12-18T15:55:00+00:00",
+      "min_dist_km": 235.281,
+      "rel_speed_km_s": 7.78,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-2139",
+      "debris_norad_id": 48554,
+      "tca_utc": "2026-12-18T16:00:00+00:00",
+      "min_dist_km": 243.265,
+      "rel_speed_km_s": 10.533,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3509",
+      "debris_norad_id": 51737,
+      "tca_utc": "2026-12-18T18:05:00+00:00",
+      "min_dist_km": 249.573,
+      "rel_speed_km_s": 3.259,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4415",
+      "debris_norad_id": 53465,
+      "tca_utc": "2026-12-19T16:15:00+00:00",
+      "min_dist_km": 251.487,
+      "rel_speed_km_s": 6.088,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-2219",
+      "debris_norad_id": 48569,
+      "tca_utc": "2026-12-19T08:15:00+00:00",
+      "min_dist_km": 264.967,
+      "rel_speed_km_s": 10.551,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1365",
+      "debris_norad_id": 45590,
+      "tca_utc": "2026-12-18T23:35:00+00:00",
+      "min_dist_km": 269.341,
+      "rel_speed_km_s": 2.604,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4270",
+      "debris_norad_id": 52863,
+      "tca_utc": "2026-12-18T23:35:00+00:00",
+      "min_dist_km": 280.502,
+      "rel_speed_km_s": 4.23,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4689",
+      "debris_norad_id": 53590,
+      "tca_utc": "2026-12-19T17:55:00+00:00",
+      "min_dist_km": 282.589,
+      "rel_speed_km_s": 10.697,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4403",
+      "debris_norad_id": 53197,
+      "tca_utc": "2026-12-18T12:50:00+00:00",
+      "min_dist_km": 294.177,
+      "rel_speed_km_s": 8.95,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4394",
+      "debris_norad_id": 53467,
+      "tca_utc": "2026-12-18T18:40:00+00:00",
+      "min_dist_km": 303.521,
+      "rel_speed_km_s": 6.75,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4549",
+      "debris_norad_id": 53433,
+      "tca_utc": "2026-12-20T09:00:00+00:00",
+      "min_dist_km": 306.328,
+      "rel_speed_km_s": 10.541,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4279",
+      "debris_norad_id": 53018,
+      "tca_utc": "2026-12-19T19:00:00+00:00",
+      "min_dist_km": 313.682,
+      "rel_speed_km_s": 7.469,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1582",
+      "debris_norad_id": 46043,
+      "tca_utc": "2026-12-19T10:35:00+00:00",
+      "min_dist_km": 315.619,
+      "rel_speed_km_s": 10.552,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "SL-3 R/B",
+      "debris_norad_id": 5118,
+      "tca_utc": "2026-12-19T01:10:00+00:00",
+      "min_dist_km": 327.514,
+      "rel_speed_km_s": 7.218,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1402",
+      "debris_norad_id": 45685,
+      "tca_utc": "2026-12-20T02:35:00+00:00",
+      "min_dist_km": 328.158,
+      "rel_speed_km_s": 4.636,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3987",
+      "debris_norad_id": 52699,
+      "tca_utc": "2026-12-19T07:35:00+00:00",
+      "min_dist_km": 331.168,
+      "rel_speed_km_s": 11.885,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-5040",
+      "debris_norad_id": 53914,
+      "tca_utc": "2026-12-18T22:45:00+00:00",
+      "min_dist_km": 333.367,
+      "rel_speed_km_s": 3.154,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1464",
+      "debris_norad_id": 45751,
+      "tca_utc": "2026-12-18T13:45:00+00:00",
+      "min_dist_km": 346.109,
+      "rel_speed_km_s": 11.711,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "JILIN-1 GAOFEN 03D51",
+      "debris_norad_id": 54252,
+      "tca_utc": "2026-12-19T18:45:00+00:00",
+      "min_dist_km": 347.881,
+      "rel_speed_km_s": 8.699,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4431",
+      "debris_norad_id": 53486,
+      "tca_utc": "2026-12-19T14:45:00+00:00",
+      "min_dist_km": 351.092,
+      "rel_speed_km_s": 6.61,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4758",
+      "debris_norad_id": 53820,
+      "tca_utc": "2026-12-20T03:20:00+00:00",
+      "min_dist_km": 356.372,
+      "rel_speed_km_s": 4.168,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4046",
+      "debris_norad_id": 52842,
+      "tca_utc": "2026-12-19T12:00:00+00:00",
+      "min_dist_km": 360.718,
+      "rel_speed_km_s": 5.252,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "OBJECT G",
+      "debris_norad_id": 40905,
+      "tca_utc": "2026-12-19T02:00:00+00:00",
+      "min_dist_km": 365.284,
+      "rel_speed_km_s": 8.624,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1609",
+      "debris_norad_id": 47621,
+      "tca_utc": "2026-12-19T01:55:00+00:00",
+      "min_dist_km": 377.059,
+      "rel_speed_km_s": 2.518,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "RAVAN",
+      "debris_norad_id": 41849,
+      "tca_utc": "2026-12-19T10:40:00+00:00",
+      "min_dist_km": 386.682,
+      "rel_speed_km_s": 14.775,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4435",
+      "debris_norad_id": 53502,
+      "tca_utc": "2026-12-20T03:10:00+00:00",
+      "min_dist_km": 394.304,
+      "rel_speed_km_s": 6.771,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4123",
+      "debris_norad_id": 53539,
+      "tca_utc": "2026-12-19T07:25:00+00:00",
+      "min_dist_km": 398.467,
+      "rel_speed_km_s": 8.737,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1255",
+      "debris_norad_id": 45399,
+      "tca_utc": "2026-12-19T07:20:00+00:00",
+      "min_dist_km": 398.795,
+      "rel_speed_km_s": 2.576,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-5704",
+      "debris_norad_id": 55486,
+      "tca_utc": "2026-12-19T05:50:00+00:00",
+      "min_dist_km": 401.639,
+      "rel_speed_km_s": 3.596,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4676",
+      "debris_norad_id": 53598,
+      "tca_utc": "2026-12-18T15:40:00+00:00",
+      "min_dist_km": 412.341,
+      "rel_speed_km_s": 8.79,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4452",
+      "debris_norad_id": 53658,
+      "tca_utc": "2026-12-19T22:05:00+00:00",
+      "min_dist_km": 420.348,
+      "rel_speed_km_s": 13.744,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "FENGYUN 1C DEB",
+      "debris_norad_id": 32203,
+      "tca_utc": "2026-12-19T12:05:00+00:00",
+      "min_dist_km": 437.683,
+      "rel_speed_km_s": 14.142,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4747",
+      "debris_norad_id": 53832,
+      "tca_utc": "2026-12-19T11:55:00+00:00",
+      "min_dist_km": 438.927,
+      "rel_speed_km_s": 3.86,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4432",
+      "debris_norad_id": 53487,
+      "tca_utc": "2026-12-18T21:40:00+00:00",
+      "min_dist_km": 439.928,
+      "rel_speed_km_s": 5.998,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4049",
+      "debris_norad_id": 52840,
+      "tca_utc": "2026-12-19T20:25:00+00:00",
+      "min_dist_km": 444.092,
+      "rel_speed_km_s": 1.485,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4690",
+      "debris_norad_id": 53604,
+      "tca_utc": "2026-12-20T03:15:00+00:00",
+      "min_dist_km": 453.015,
+      "rel_speed_km_s": 9.521,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1664",
+      "debris_norad_id": 46553,
+      "tca_utc": "2026-12-19T19:45:00+00:00",
+      "min_dist_km": 454.282,
+      "rel_speed_km_s": 7.604,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "COSMOS 1743",
+      "debris_norad_id": 16719,
+      "tca_utc": "2026-12-18T17:55:00+00:00",
+      "min_dist_km": 455.339,
+      "rel_speed_km_s": 4.881,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1771",
+      "debris_norad_id": 46384,
+      "tca_utc": "2026-12-19T12:35:00+00:00",
+      "min_dist_km": 461.292,
+      "rel_speed_km_s": 8.038,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3979",
+      "debris_norad_id": 52608,
+      "tca_utc": "2026-12-20T08:45:00+00:00",
+      "min_dist_km": 466.202,
+      "rel_speed_km_s": 6.431,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "MOMENTUS-X1",
+      "debris_norad_id": 44408,
+      "tca_utc": "2026-12-20T01:15:00+00:00",
+      "min_dist_km": 472.35,
+      "rel_speed_km_s": 7.673,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "JILIN-1 GAOFEN 03D08",
+      "debris_norad_id": 54251,
+      "tca_utc": "2026-12-19T02:30:00+00:00",
+      "min_dist_km": 472.39,
+      "rel_speed_km_s": 8.592,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3718",
+      "debris_norad_id": 52132,
+      "tca_utc": "2026-12-20T08:10:00+00:00",
+      "min_dist_km": 473.13,
+      "rel_speed_km_s": 8.567,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4043",
+      "debris_norad_id": 52836,
+      "tca_utc": "2026-12-19T14:15:00+00:00",
+      "min_dist_km": 490.255,
+      "rel_speed_km_s": 3.419,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4421",
+      "debris_norad_id": 53488,
+      "tca_utc": "2026-12-20T06:10:00+00:00",
+      "min_dist_km": 498.054,
+      "rel_speed_km_s": 6.2,
+      "risk_tier": "MEDIUM"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1502",
+      "debris_norad_id": 45764,
+      "tca_utc": "2026-12-20T07:30:00+00:00",
+      "min_dist_km": 512.681,
+      "rel_speed_km_s": 11.179,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3987",
+      "debris_norad_id": 52699,
+      "tca_utc": "2026-12-19T10:10:00+00:00",
+      "min_dist_km": 519.473,
+      "rel_speed_km_s": 12.622,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-5036",
+      "debris_norad_id": 53917,
+      "tca_utc": "2026-12-19T17:15:00+00:00",
+      "min_dist_km": 536.082,
+      "rel_speed_km_s": 5.305,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "OBJECT G",
+      "debris_norad_id": 40905,
+      "tca_utc": "2026-12-19T01:05:00+00:00",
+      "min_dist_km": 540.677,
+      "rel_speed_km_s": 5.389,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4105",
+      "debris_norad_id": 53168,
+      "tca_utc": "2026-12-20T02:15:00+00:00",
+      "min_dist_km": 544.374,
+      "rel_speed_km_s": 12.21,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4690",
+      "debris_norad_id": 53604,
+      "tca_utc": "2026-12-19T05:45:00+00:00",
+      "min_dist_km": 549.383,
+      "rel_speed_km_s": 5.913,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4368",
+      "debris_norad_id": 53234,
+      "tca_utc": "2026-12-19T10:20:00+00:00",
+      "min_dist_km": 552.636,
+      "rel_speed_km_s": 6.637,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1402",
+      "debris_norad_id": 45685,
+      "tca_utc": "2026-12-19T20:40:00+00:00",
+      "min_dist_km": 558.398,
+      "rel_speed_km_s": 7.992,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4368",
+      "debris_norad_id": 53234,
+      "tca_utc": "2026-12-19T05:00:00+00:00",
+      "min_dist_km": 564.051,
+      "rel_speed_km_s": 0.502,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4426",
+      "debris_norad_id": 53484,
+      "tca_utc": "2026-12-19T23:45:00+00:00",
+      "min_dist_km": 566.253,
+      "rel_speed_km_s": 11.881,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4432",
+      "debris_norad_id": 53487,
+      "tca_utc": "2026-12-19T15:20:00+00:00",
+      "min_dist_km": 571.031,
+      "rel_speed_km_s": 11.835,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "SL-3 R/B",
+      "debris_norad_id": 5118,
+      "tca_utc": "2026-12-20T01:35:00+00:00",
+      "min_dist_km": 572.855,
+      "rel_speed_km_s": 5.779,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-5021",
+      "debris_norad_id": 53902,
+      "tca_utc": "2026-12-19T17:35:00+00:00",
+      "min_dist_km": 573.047,
+      "rel_speed_km_s": 7.083,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4383",
+      "debris_norad_id": 53473,
+      "tca_utc": "2026-12-20T09:50:00+00:00",
+      "min_dist_km": 573.63,
+      "rel_speed_km_s": 12.636,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-2219",
+      "debris_norad_id": 48569,
+      "tca_utc": "2026-12-19T11:15:00+00:00",
+      "min_dist_km": 574.068,
+      "rel_speed_km_s": 14.507,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4398",
+      "debris_norad_id": 53466,
+      "tca_utc": "2026-12-19T16:20:00+00:00",
+      "min_dist_km": 574.346,
+      "rel_speed_km_s": 6.563,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4548",
+      "debris_norad_id": 53431,
+      "tca_utc": "2026-12-19T18:30:00+00:00",
+      "min_dist_km": 576.544,
+      "rel_speed_km_s": 14.357,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "MOMENTUS-X1",
+      "debris_norad_id": 44408,
+      "tca_utc": "2026-12-19T21:15:00+00:00",
+      "min_dist_km": 578.333,
+      "rel_speed_km_s": 1.54,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4368",
+      "debris_norad_id": 53234,
+      "tca_utc": "2026-12-19T11:00:00+00:00",
+      "min_dist_km": 578.727,
+      "rel_speed_km_s": 1.232,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4279",
+      "debris_norad_id": 53018,
+      "tca_utc": "2026-12-20T06:00:00+00:00",
+      "min_dist_km": 580.026,
+      "rel_speed_km_s": 14.625,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4388",
+      "debris_norad_id": 53651,
+      "tca_utc": "2026-12-19T09:40:00+00:00",
+      "min_dist_km": 581.529,
+      "rel_speed_km_s": 15.025,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-2190",
+      "debris_norad_id": 48564,
+      "tca_utc": "2026-12-20T03:25:00+00:00",
+      "min_dist_km": 586.219,
+      "rel_speed_km_s": 14.249,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4043",
+      "debris_norad_id": 52836,
+      "tca_utc": "2026-12-19T17:15:00+00:00",
+      "min_dist_km": 589.531,
+      "rel_speed_km_s": 13.369,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4692",
+      "debris_norad_id": 53603,
+      "tca_utc": "2026-12-20T05:35:00+00:00",
+      "min_dist_km": 589.885,
+      "rel_speed_km_s": 8.558,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "COSMOS 1743",
+      "debris_norad_id": 16719,
+      "tca_utc": "2026-12-20T03:15:00+00:00",
+      "min_dist_km": 595.028,
+      "rel_speed_km_s": 7.422,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4377",
+      "debris_norad_id": 53221,
+      "tca_utc": "2026-12-19T12:40:00+00:00",
+      "min_dist_km": 595.942,
+      "rel_speed_km_s": 1.933,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-5021",
+      "debris_norad_id": 53902,
+      "tca_utc": "2026-12-19T11:50:00+00:00",
+      "min_dist_km": 597.356,
+      "rel_speed_km_s": 6.587,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4270",
+      "debris_norad_id": 52863,
+      "tca_utc": "2026-12-18T14:00:00+00:00",
+      "min_dist_km": 597.649,
+      "rel_speed_km_s": 10.38,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3942",
+      "debris_norad_id": 52563,
+      "tca_utc": "2026-12-19T16:35:00+00:00",
+      "min_dist_km": 598.14,
+      "rel_speed_km_s": 14.73,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-2190",
+      "debris_norad_id": 48564,
+      "tca_utc": "2026-12-20T10:30:00+00:00",
+      "min_dist_km": 598.152,
+      "rel_speed_km_s": 14.339,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4091",
+      "debris_norad_id": 52830,
+      "tca_utc": "2026-12-20T09:15:00+00:00",
+      "min_dist_km": 598.772,
+      "rel_speed_km_s": 14.046,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4268",
+      "debris_norad_id": 53183,
+      "tca_utc": "2026-12-19T21:35:00+00:00",
+      "min_dist_km": 602.751,
+      "rel_speed_km_s": 14.748,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4294",
+      "debris_norad_id": 53176,
+      "tca_utc": "2026-12-19T17:45:00+00:00",
+      "min_dist_km": 604.844,
+      "rel_speed_km_s": 11.801,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4409",
+      "debris_norad_id": 53203,
+      "tca_utc": "2026-12-18T12:00:00+00:00",
+      "min_dist_km": 605.085,
+      "rel_speed_km_s": 1.858,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "COSMOS 1743",
+      "debris_norad_id": 16719,
+      "tca_utc": "2026-12-18T23:25:00+00:00",
+      "min_dist_km": 605.679,
+      "rel_speed_km_s": 13.184,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "VIGORIDE-5",
+      "debris_norad_id": 55056,
+      "tca_utc": "2026-12-18T23:20:00+00:00",
+      "min_dist_km": 608.411,
+      "rel_speed_km_s": 0.658,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4091",
+      "debris_norad_id": 52830,
+      "tca_utc": "2026-12-19T21:15:00+00:00",
+      "min_dist_km": 610.795,
+      "rel_speed_km_s": 5.494,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3987",
+      "debris_norad_id": 52699,
+      "tca_utc": "2026-12-20T11:15:00+00:00",
+      "min_dist_km": 611.288,
+      "rel_speed_km_s": 14.699,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4403",
+      "debris_norad_id": 53197,
+      "tca_utc": "2026-12-18T17:05:00+00:00",
+      "min_dist_km": 611.592,
+      "rel_speed_km_s": 1.926,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-5021",
+      "debris_norad_id": 53902,
+      "tca_utc": "2026-12-19T16:30:00+00:00",
+      "min_dist_km": 611.945,
+      "rel_speed_km_s": 6.665,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4452",
+      "debris_norad_id": 53658,
+      "tca_utc": "2026-12-20T02:10:00+00:00",
+      "min_dist_km": 612.413,
+      "rel_speed_km_s": 14.795,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-5177",
+      "debris_norad_id": 54090,
+      "tca_utc": "2026-12-19T02:50:00+00:00",
+      "min_dist_km": 613.192,
+      "rel_speed_km_s": 7.278,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "OBJECT G",
+      "debris_norad_id": 40905,
+      "tca_utc": "2026-12-18T20:30:00+00:00",
+      "min_dist_km": 614.043,
+      "rel_speed_km_s": 1.787,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3997",
+      "debris_norad_id": 52609,
+      "tca_utc": "2026-12-20T07:10:00+00:00",
+      "min_dist_km": 614.072,
+      "rel_speed_km_s": 7.117,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1365",
+      "debris_norad_id": 45590,
+      "tca_utc": "2026-12-20T03:20:00+00:00",
+      "min_dist_km": 615.262,
+      "rel_speed_km_s": 12.795,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4366",
+      "debris_norad_id": 53227,
+      "tca_utc": "2026-12-20T08:10:00+00:00",
+      "min_dist_km": 616.544,
+      "rel_speed_km_s": 1.849,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-2139",
+      "debris_norad_id": 48554,
+      "tca_utc": "2026-12-19T20:35:00+00:00",
+      "min_dist_km": 616.803,
+      "rel_speed_km_s": 14.427,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1664",
+      "debris_norad_id": 46553,
+      "tca_utc": "2026-12-19T16:35:00+00:00",
+      "min_dist_km": 617.423,
+      "rel_speed_km_s": 14.687,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1582",
+      "debris_norad_id": 46043,
+      "tca_utc": "2026-12-20T01:15:00+00:00",
+      "min_dist_km": 619.395,
+      "rel_speed_km_s": 14.288,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "SL-3 R/B",
+      "debris_norad_id": 5118,
+      "tca_utc": "2026-12-19T20:05:00+00:00",
+      "min_dist_km": 621.33,
+      "rel_speed_km_s": 2.949,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3706",
+      "debris_norad_id": 52105,
+      "tca_utc": "2026-12-20T05:15:00+00:00",
+      "min_dist_km": 622.171,
+      "rel_speed_km_s": 14.757,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4435",
+      "debris_norad_id": 53502,
+      "tca_utc": "2026-12-20T11:40:00+00:00",
+      "min_dist_km": 623.414,
+      "rel_speed_km_s": 7.043,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4385",
+      "debris_norad_id": 53198,
+      "tca_utc": "2026-12-18T18:05:00+00:00",
+      "min_dist_km": 623.505,
+      "rel_speed_km_s": 2.685,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4452",
+      "debris_norad_id": 53658,
+      "tca_utc": "2026-12-20T11:40:00+00:00",
+      "min_dist_km": 624.47,
+      "rel_speed_km_s": 14.021,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4409",
+      "debris_norad_id": 53203,
+      "tca_utc": "2026-12-18T15:50:00+00:00",
+      "min_dist_km": 624.706,
+      "rel_speed_km_s": 5.337,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "FENGYUN 1C DEB",
+      "debris_norad_id": 32203,
+      "tca_utc": "2026-12-20T10:20:00+00:00",
+      "min_dist_km": 625.422,
+      "rel_speed_km_s": 15.041,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4366",
+      "debris_norad_id": 53227,
+      "tca_utc": "2026-12-19T11:55:00+00:00",
+      "min_dist_km": 626.816,
+      "rel_speed_km_s": 2.6,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "DRAGRACER 2 (AUGURY)",
+      "debris_norad_id": 46955,
+      "tca_utc": "2026-12-19T04:40:00+00:00",
+      "min_dist_km": 627.694,
+      "rel_speed_km_s": 14.812,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3929",
+      "debris_norad_id": 52567,
+      "tca_utc": "2026-12-20T07:40:00+00:00",
+      "min_dist_km": 628.647,
+      "rel_speed_km_s": 14.614,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3987",
+      "debris_norad_id": 52699,
+      "tca_utc": "2026-12-19T15:45:00+00:00",
+      "min_dist_km": 629.411,
+      "rel_speed_km_s": 14.688,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4377",
+      "debris_norad_id": 53221,
+      "tca_utc": "2026-12-19T18:40:00+00:00",
+      "min_dist_km": 629.45,
+      "rel_speed_km_s": 2.707,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4692",
+      "debris_norad_id": 53603,
+      "tca_utc": "2026-12-18T12:40:00+00:00",
+      "min_dist_km": 629.914,
+      "rel_speed_km_s": 7.798,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-2155",
+      "debris_norad_id": 48557,
+      "tca_utc": "2026-12-18T22:35:00+00:00",
+      "min_dist_km": 630.622,
+      "rel_speed_km_s": 14.429,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1356",
+      "debris_norad_id": 45564,
+      "tca_utc": "2026-12-19T17:15:00+00:00",
+      "min_dist_km": 630.74,
+      "rel_speed_km_s": 7.235,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4431",
+      "debris_norad_id": 53486,
+      "tca_utc": "2026-12-20T07:25:00+00:00",
+      "min_dist_km": 632.423,
+      "rel_speed_km_s": 7.011,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4388",
+      "debris_norad_id": 53651,
+      "tca_utc": "2026-12-19T19:40:00+00:00",
+      "min_dist_km": 632.623,
+      "rel_speed_km_s": 13.139,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-2219",
+      "debris_norad_id": 48569,
+      "tca_utc": "2026-12-18T19:50:00+00:00",
+      "min_dist_km": 634.345,
+      "rel_speed_km_s": 14.06,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "HAWK-3C",
+      "debris_norad_id": 48948,
+      "tca_utc": "2026-12-18T12:00:00+00:00",
+      "min_dist_km": 634.627,
+      "rel_speed_km_s": 14.411,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1365",
+      "debris_norad_id": 45590,
+      "tca_utc": "2026-12-20T04:15:00+00:00",
+      "min_dist_km": 635.405,
+      "rel_speed_km_s": 8.416,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3942",
+      "debris_norad_id": 52563,
+      "tca_utc": "2026-12-19T11:00:00+00:00",
+      "min_dist_km": 635.549,
+      "rel_speed_km_s": 12.938,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4410",
+      "debris_norad_id": 53204,
+      "tca_utc": "2026-12-20T09:00:00+00:00",
+      "min_dist_km": 635.828,
+      "rel_speed_km_s": 0.56,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1266",
+      "debris_norad_id": 45383,
+      "tca_utc": "2026-12-20T05:00:00+00:00",
+      "min_dist_km": 635.925,
+      "rel_speed_km_s": 6.07,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4548",
+      "debris_norad_id": 53431,
+      "tca_utc": "2026-12-19T00:15:00+00:00",
+      "min_dist_km": 636.611,
+      "rel_speed_km_s": 14.365,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "RAVAN",
+      "debris_norad_id": 41849,
+      "tca_utc": "2026-12-19T19:45:00+00:00",
+      "min_dist_km": 637.224,
+      "rel_speed_km_s": 14.816,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-2139",
+      "debris_norad_id": 48554,
+      "tca_utc": "2026-12-20T03:25:00+00:00",
+      "min_dist_km": 638.547,
+      "rel_speed_km_s": 14.228,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4366",
+      "debris_norad_id": 53227,
+      "tca_utc": "2026-12-19T11:10:00+00:00",
+      "min_dist_km": 640.764,
+      "rel_speed_km_s": 5.33,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4452",
+      "debris_norad_id": 53658,
+      "tca_utc": "2026-12-20T10:30:00+00:00",
+      "min_dist_km": 641.392,
+      "rel_speed_km_s": 14.924,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "MOMENTUS-X1",
+      "debris_norad_id": 44408,
+      "tca_utc": "2026-12-19T15:15:00+00:00",
+      "min_dist_km": 642.006,
+      "rel_speed_km_s": 0.817,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4091",
+      "debris_norad_id": 52830,
+      "tca_utc": "2026-12-20T10:10:00+00:00",
+      "min_dist_km": 642.159,
+      "rel_speed_km_s": 10.544,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "HAWK-3B",
+      "debris_norad_id": 48931,
+      "tca_utc": "2026-12-19T03:45:00+00:00",
+      "min_dist_km": 642.571,
+      "rel_speed_km_s": 14.819,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4137",
+      "debris_norad_id": 53031,
+      "tca_utc": "2026-12-19T15:00:00+00:00",
+      "min_dist_km": 643.699,
+      "rel_speed_km_s": 14.732,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "OBJECT G",
+      "debris_norad_id": 40905,
+      "tca_utc": "2026-12-18T13:00:00+00:00",
+      "min_dist_km": 643.737,
+      "rel_speed_km_s": 2.507,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4275",
+      "debris_norad_id": 53008,
+      "tca_utc": "2026-12-18T18:05:00+00:00",
+      "min_dist_km": 643.887,
+      "rel_speed_km_s": 14.44,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-5177",
+      "debris_norad_id": 54090,
+      "tca_utc": "2026-12-20T05:00:00+00:00",
+      "min_dist_km": 645.206,
+      "rel_speed_km_s": 11.329,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1582",
+      "debris_norad_id": 46043,
+      "tca_utc": "2026-12-20T01:40:00+00:00",
+      "min_dist_km": 646.416,
+      "rel_speed_km_s": 14.409,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4268",
+      "debris_norad_id": 53183,
+      "tca_utc": "2026-12-19T15:40:00+00:00",
+      "min_dist_km": 647.223,
+      "rel_speed_km_s": 14.713,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4030",
+      "debris_norad_id": 52698,
+      "tca_utc": "2026-12-20T02:00:00+00:00",
+      "min_dist_km": 647.637,
+      "rel_speed_km_s": 14.381,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4747",
+      "debris_norad_id": 53832,
+      "tca_utc": "2026-12-20T05:55:00+00:00",
+      "min_dist_km": 647.886,
+      "rel_speed_km_s": 8.335,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4208",
+      "debris_norad_id": 52844,
+      "tca_utc": "2026-12-20T04:15:00+00:00",
+      "min_dist_km": 648.532,
+      "rel_speed_km_s": 5.152,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1304",
+      "debris_norad_id": 45376,
+      "tca_utc": "2026-12-19T09:00:00+00:00",
+      "min_dist_km": 648.558,
+      "rel_speed_km_s": 14.714,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1664",
+      "debris_norad_id": 46553,
+      "tca_utc": "2026-12-19T02:40:00+00:00",
+      "min_dist_km": 649.078,
+      "rel_speed_km_s": 13.011,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1555",
+      "debris_norad_id": 46032,
+      "tca_utc": "2026-12-19T04:30:00+00:00",
+      "min_dist_km": 650.518,
+      "rel_speed_km_s": 14.562,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1664",
+      "debris_norad_id": 46553,
+      "tca_utc": "2026-12-19T08:40:00+00:00",
+      "min_dist_km": 651.079,
+      "rel_speed_km_s": 12.571,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4549",
+      "debris_norad_id": 53433,
+      "tca_utc": "2026-12-19T18:30:00+00:00",
+      "min_dist_km": 652.841,
+      "rel_speed_km_s": 14.295,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4410",
+      "debris_norad_id": 53204,
+      "tca_utc": "2026-12-19T14:25:00+00:00",
+      "min_dist_km": 653.805,
+      "rel_speed_km_s": 1.268,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3941",
+      "debris_norad_id": 52638,
+      "tca_utc": "2026-12-20T00:25:00+00:00",
+      "min_dist_km": 654.845,
+      "rel_speed_km_s": 8.208,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1308",
+      "debris_norad_id": 45419,
+      "tca_utc": "2026-12-20T10:05:00+00:00",
+      "min_dist_km": 655.291,
+      "rel_speed_km_s": 12.36,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4383",
+      "debris_norad_id": 53473,
+      "tca_utc": "2026-12-20T02:15:00+00:00",
+      "min_dist_km": 657.27,
+      "rel_speed_km_s": 7.388,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-5036",
+      "debris_norad_id": 53917,
+      "tca_utc": "2026-12-20T01:55:00+00:00",
+      "min_dist_km": 657.851,
+      "rel_speed_km_s": 6.226,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4263",
+      "debris_norad_id": 53010,
+      "tca_utc": "2026-12-19T01:00:00+00:00",
+      "min_dist_km": 658.12,
+      "rel_speed_km_s": 14.247,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "DRAGRACER 2 (AUGURY)",
+      "debris_norad_id": 46955,
+      "tca_utc": "2026-12-20T01:05:00+00:00",
+      "min_dist_km": 658.153,
+      "rel_speed_km_s": 12.539,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4294",
+      "debris_norad_id": 53176,
+      "tca_utc": "2026-12-18T17:50:00+00:00",
+      "min_dist_km": 658.43,
+      "rel_speed_km_s": 14.379,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4409",
+      "debris_norad_id": 53203,
+      "tca_utc": "2026-12-20T09:05:00+00:00",
+      "min_dist_km": 658.608,
+      "rel_speed_km_s": 2.573,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1582",
+      "debris_norad_id": 46043,
+      "tca_utc": "2026-12-19T18:55:00+00:00",
+      "min_dist_km": 659.842,
+      "rel_speed_km_s": 14.306,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4421",
+      "debris_norad_id": 53488,
+      "tca_utc": "2026-12-18T23:10:00+00:00",
+      "min_dist_km": 660.885,
+      "rel_speed_km_s": 5.444,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3979",
+      "debris_norad_id": 52608,
+      "tca_utc": "2026-12-20T11:25:00+00:00",
+      "min_dist_km": 662.16,
+      "rel_speed_km_s": 7.288,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-2139",
+      "debris_norad_id": 48554,
+      "tca_utc": "2026-12-20T10:30:00+00:00",
+      "min_dist_km": 662.209,
+      "rel_speed_km_s": 14.348,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-5704",
+      "debris_norad_id": 55486,
+      "tca_utc": "2026-12-18T14:55:00+00:00",
+      "min_dist_km": 663.161,
+      "rel_speed_km_s": 10.323,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1402",
+      "debris_norad_id": 45685,
+      "tca_utc": "2026-12-19T09:00:00+00:00",
+      "min_dist_km": 665.197,
+      "rel_speed_km_s": 6.036,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "HAWK-3A",
+      "debris_norad_id": 48957,
+      "tca_utc": "2026-12-19T10:05:00+00:00",
+      "min_dist_km": 666.966,
+      "rel_speed_km_s": 14.305,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4393",
+      "debris_norad_id": 53470,
+      "tca_utc": "2026-12-18T22:30:00+00:00",
+      "min_dist_km": 667.244,
+      "rel_speed_km_s": 11.48,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "JILIN-1 GAOFEN 3F",
+      "debris_norad_id": 46458,
+      "tca_utc": "2026-12-18T12:50:00+00:00",
+      "min_dist_km": 667.478,
+      "rel_speed_km_s": 1.843,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4279",
+      "debris_norad_id": 53018,
+      "tca_utc": "2026-12-19T08:40:00+00:00",
+      "min_dist_km": 667.897,
+      "rel_speed_km_s": 12.463,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4208",
+      "debris_norad_id": 52844,
+      "tca_utc": "2026-12-20T05:50:00+00:00",
+      "min_dist_km": 668.412,
+      "rel_speed_km_s": 10.807,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1771",
+      "debris_norad_id": 46384,
+      "tca_utc": "2026-12-20T00:20:00+00:00",
+      "min_dist_km": 668.519,
+      "rel_speed_km_s": 7.982,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3718",
+      "debris_norad_id": 52132,
+      "tca_utc": "2026-12-19T06:55:00+00:00",
+      "min_dist_km": 671.806,
+      "rel_speed_km_s": 13.533,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "VIGORIDE-5",
+      "debris_norad_id": 55056,
+      "tca_utc": "2026-12-19T18:40:00+00:00",
+      "min_dist_km": 673.468,
+      "rel_speed_km_s": 1.444,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4435",
+      "debris_norad_id": 53502,
+      "tca_utc": "2026-12-19T05:00:00+00:00",
+      "min_dist_km": 673.668,
+      "rel_speed_km_s": 7.692,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4393",
+      "debris_norad_id": 53470,
+      "tca_utc": "2026-12-19T20:20:00+00:00",
+      "min_dist_km": 673.767,
+      "rel_speed_km_s": 5.663,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3718",
+      "debris_norad_id": 52132,
+      "tca_utc": "2026-12-19T06:35:00+00:00",
+      "min_dist_km": 675.468,
+      "rel_speed_km_s": 14.729,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4137",
+      "debris_norad_id": 53031,
+      "tca_utc": "2026-12-19T02:40:00+00:00",
+      "min_dist_km": 677.874,
+      "rel_speed_km_s": 13.691,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4415",
+      "debris_norad_id": 53465,
+      "tca_utc": "2026-12-19T06:05:00+00:00",
+      "min_dist_km": 678.072,
+      "rel_speed_km_s": 11.76,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4377",
+      "debris_norad_id": 53221,
+      "tca_utc": "2026-12-19T15:10:00+00:00",
+      "min_dist_km": 682.878,
+      "rel_speed_km_s": 8.419,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1555",
+      "debris_norad_id": 46032,
+      "tca_utc": "2026-12-18T21:45:00+00:00",
+      "min_dist_km": 683.236,
+      "rel_speed_km_s": 14.467,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "JILIN-1 GAOFEN 3F",
+      "debris_norad_id": 46458,
+      "tca_utc": "2026-12-18T18:05:00+00:00",
+      "min_dist_km": 683.811,
+      "rel_speed_km_s": 2.593,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4397",
+      "debris_norad_id": 53205,
+      "tca_utc": "2026-12-19T11:00:00+00:00",
+      "min_dist_km": 683.832,
+      "rel_speed_km_s": 1.767,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4388",
+      "debris_norad_id": 53651,
+      "tca_utc": "2026-12-19T14:05:00+00:00",
+      "min_dist_km": 684.053,
+      "rel_speed_km_s": 15.0,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4397",
+      "debris_norad_id": 53205,
+      "tca_utc": "2026-12-18T16:20:00+00:00",
+      "min_dist_km": 684.434,
+      "rel_speed_km_s": 2.578,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1266",
+      "debris_norad_id": 45383,
+      "tca_utc": "2026-12-19T07:15:00+00:00",
+      "min_dist_km": 685.035,
+      "rel_speed_km_s": 14.455,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4403",
+      "debris_norad_id": 53197,
+      "tca_utc": "2026-12-19T23:45:00+00:00",
+      "min_dist_km": 685.794,
+      "rel_speed_km_s": 2.68,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3973",
+      "debris_norad_id": 52645,
+      "tca_utc": "2026-12-19T06:35:00+00:00",
+      "min_dist_km": 686.041,
+      "rel_speed_km_s": 8.288,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4049",
+      "debris_norad_id": 52840,
+      "tca_utc": "2026-12-18T17:40:00+00:00",
+      "min_dist_km": 688.254,
+      "rel_speed_km_s": 12.65,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4432",
+      "debris_norad_id": 53487,
+      "tca_utc": "2026-12-20T11:35:00+00:00",
+      "min_dist_km": 688.635,
+      "rel_speed_km_s": 6.156,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4421",
+      "debris_norad_id": 53488,
+      "tca_utc": "2026-12-18T21:40:00+00:00",
+      "min_dist_km": 689.424,
+      "rel_speed_km_s": 11.818,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4548",
+      "debris_norad_id": 53431,
+      "tca_utc": "2026-12-19T06:10:00+00:00",
+      "min_dist_km": 689.724,
+      "rel_speed_km_s": 14.49,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4555",
+      "debris_norad_id": 53572,
+      "tca_utc": "2026-12-19T17:20:00+00:00",
+      "min_dist_km": 691.027,
+      "rel_speed_km_s": 14.606,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1502",
+      "debris_norad_id": 45764,
+      "tca_utc": "2026-12-20T06:00:00+00:00",
+      "min_dist_km": 691.045,
+      "rel_speed_km_s": 14.659,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1771",
+      "debris_norad_id": 46384,
+      "tca_utc": "2026-12-19T02:15:00+00:00",
+      "min_dist_km": 691.46,
+      "rel_speed_km_s": 6.113,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4426",
+      "debris_norad_id": 53484,
+      "tca_utc": "2026-12-19T17:45:00+00:00",
+      "min_dist_km": 691.792,
+      "rel_speed_km_s": 6.213,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4263",
+      "debris_norad_id": 53010,
+      "tca_utc": "2026-12-19T11:45:00+00:00",
+      "min_dist_km": 694.617,
+      "rel_speed_km_s": 14.567,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4651",
+      "debris_norad_id": 53729,
+      "tca_utc": "2026-12-20T00:20:00+00:00",
+      "min_dist_km": 695.973,
+      "rel_speed_km_s": 8.324,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "RAVAN",
+      "debris_norad_id": 41849,
+      "tca_utc": "2026-12-20T03:15:00+00:00",
+      "min_dist_km": 696.608,
+      "rel_speed_km_s": 14.66,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3052",
+      "debris_norad_id": 49165,
+      "tca_utc": "2026-12-19T12:35:00+00:00",
+      "min_dist_km": 696.922,
+      "rel_speed_km_s": 14.675,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1304",
+      "debris_norad_id": 45376,
+      "tca_utc": "2026-12-18T19:00:00+00:00",
+      "min_dist_km": 697.816,
+      "rel_speed_km_s": 13.184,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3509",
+      "debris_norad_id": 51737,
+      "tca_utc": "2026-12-18T18:20:00+00:00",
+      "min_dist_km": 698.443,
+      "rel_speed_km_s": 6.055,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3509",
+      "debris_norad_id": 51737,
+      "tca_utc": "2026-12-19T13:10:00+00:00",
+      "min_dist_km": 699.096,
+      "rel_speed_km_s": 5.898,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4421",
+      "debris_norad_id": 53488,
+      "tca_utc": "2026-12-20T06:30:00+00:00",
+      "min_dist_km": 701.402,
+      "rel_speed_km_s": 6.191,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4268",
+      "debris_norad_id": 53183,
+      "tca_utc": "2026-12-19T09:20:00+00:00",
+      "min_dist_km": 702.716,
+      "rel_speed_km_s": 13.228,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "JILIN-1 GAOFEN 3F",
+      "debris_norad_id": 46458,
+      "tca_utc": "2026-12-19T17:05:00+00:00",
+      "min_dist_km": 702.971,
+      "rel_speed_km_s": 5.365,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1255",
+      "debris_norad_id": 45399,
+      "tca_utc": "2026-12-19T02:05:00+00:00",
+      "min_dist_km": 704.917,
+      "rel_speed_km_s": 13.159,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4275",
+      "debris_norad_id": 53008,
+      "tca_utc": "2026-12-19T08:40:00+00:00",
+      "min_dist_km": 705.436,
+      "rel_speed_km_s": 14.173,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-2190",
+      "debris_norad_id": 48564,
+      "tca_utc": "2026-12-20T10:10:00+00:00",
+      "min_dist_km": 705.904,
+      "rel_speed_km_s": 14.357,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-2155",
+      "debris_norad_id": 48557,
+      "tca_utc": "2026-12-18T16:35:00+00:00",
+      "min_dist_km": 709.163,
+      "rel_speed_km_s": 14.589,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3997",
+      "debris_norad_id": 52609,
+      "tca_utc": "2026-12-19T18:10:00+00:00",
+      "min_dist_km": 709.414,
+      "rel_speed_km_s": 6.832,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "HAWK-3A",
+      "debris_norad_id": 48957,
+      "tca_utc": "2026-12-19T05:25:00+00:00",
+      "min_dist_km": 709.652,
+      "rel_speed_km_s": 14.725,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4676",
+      "debris_norad_id": 53598,
+      "tca_utc": "2026-12-19T09:05:00+00:00",
+      "min_dist_km": 710.481,
+      "rel_speed_km_s": 5.875,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "HAWK-3A",
+      "debris_norad_id": 48957,
+      "tca_utc": "2026-12-19T04:55:00+00:00",
+      "min_dist_km": 710.63,
+      "rel_speed_km_s": 14.508,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "FENGYUN 1C DEB",
+      "debris_norad_id": 32203,
+      "tca_utc": "2026-12-19T00:35:00+00:00",
+      "min_dist_km": 711.2,
+      "rel_speed_km_s": 14.982,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "COSMOS 1743",
+      "debris_norad_id": 16719,
+      "tca_utc": "2026-12-19T21:15:00+00:00",
+      "min_dist_km": 712.882,
+      "rel_speed_km_s": 8.131,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "VIGORIDE-5",
+      "debris_norad_id": 55056,
+      "tca_utc": "2026-12-20T09:50:00+00:00",
+      "min_dist_km": 712.997,
+      "rel_speed_km_s": 6.543,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4046",
+      "debris_norad_id": 52842,
+      "tca_utc": "2026-12-19T16:25:00+00:00",
+      "min_dist_km": 713.468,
+      "rel_speed_km_s": 14.112,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4426",
+      "debris_norad_id": 53484,
+      "tca_utc": "2026-12-20T11:40:00+00:00",
+      "min_dist_km": 713.89,
+      "rel_speed_km_s": 5.515,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4676",
+      "debris_norad_id": 53598,
+      "tca_utc": "2026-12-20T11:30:00+00:00",
+      "min_dist_km": 717.044,
+      "rel_speed_km_s": 9.414,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4689",
+      "debris_norad_id": 53590,
+      "tca_utc": "2026-12-19T11:40:00+00:00",
+      "min_dist_km": 718.673,
+      "rel_speed_km_s": 10.751,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4030",
+      "debris_norad_id": 52698,
+      "tca_utc": "2026-12-19T19:15:00+00:00",
+      "min_dist_km": 719.507,
+      "rel_speed_km_s": 14.454,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "HAWK-3B",
+      "debris_norad_id": 48931,
+      "tca_utc": "2026-12-18T16:10:00+00:00",
+      "min_dist_km": 719.712,
+      "rel_speed_km_s": 14.403,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1464",
+      "debris_norad_id": 45751,
+      "tca_utc": "2026-12-19T10:40:00+00:00",
+      "min_dist_km": 720.704,
+      "rel_speed_km_s": 14.699,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4383",
+      "debris_norad_id": 53473,
+      "tca_utc": "2026-12-19T11:40:00+00:00",
+      "min_dist_km": 722.208,
+      "rel_speed_km_s": 6.426,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3401",
+      "debris_norad_id": 51465,
+      "tca_utc": "2026-12-18T22:00:00+00:00",
+      "min_dist_km": 723.241,
+      "rel_speed_km_s": 6.645,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1255",
+      "debris_norad_id": 45399,
+      "tca_utc": "2026-12-19T11:10:00+00:00",
+      "min_dist_km": 723.796,
+      "rel_speed_km_s": 9.247,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4758",
+      "debris_norad_id": 53820,
+      "tca_utc": "2026-12-20T04:25:00+00:00",
+      "min_dist_km": 729.141,
+      "rel_speed_km_s": 5.959,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "GLOBAL-4",
+      "debris_norad_id": 44499,
+      "tca_utc": "2026-12-19T00:50:00+00:00",
+      "min_dist_km": 729.284,
+      "rel_speed_km_s": 13.932,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4208",
+      "debris_norad_id": 52844,
+      "tca_utc": "2026-12-20T10:55:00+00:00",
+      "min_dist_km": 735.31,
+      "rel_speed_km_s": 13.91,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4689",
+      "debris_norad_id": 53590,
+      "tca_utc": "2026-12-18T12:10:00+00:00",
+      "min_dist_km": 738.614,
+      "rel_speed_km_s": 6.416,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "HAWK-3A",
+      "debris_norad_id": 48957,
+      "tca_utc": "2026-12-19T13:30:00+00:00",
+      "min_dist_km": 739.426,
+      "rel_speed_km_s": 12.736,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3401",
+      "debris_norad_id": 51465,
+      "tca_utc": "2026-12-19T12:30:00+00:00",
+      "min_dist_km": 739.907,
+      "rel_speed_km_s": 7.386,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4397",
+      "debris_norad_id": 53205,
+      "tca_utc": "2026-12-18T14:10:00+00:00",
+      "min_dist_km": 740.191,
+      "rel_speed_km_s": 5.374,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4398",
+      "debris_norad_id": 53466,
+      "tca_utc": "2026-12-19T08:30:00+00:00",
+      "min_dist_km": 746.813,
+      "rel_speed_km_s": 6.906,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4046",
+      "debris_norad_id": 52842,
+      "tca_utc": "2026-12-19T12:50:00+00:00",
+      "min_dist_km": 747.866,
+      "rel_speed_km_s": 11.187,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "JILIN-1 GAOFEN 03D08",
+      "debris_norad_id": 54251,
+      "tca_utc": "2026-12-18T12:00:00+00:00",
+      "min_dist_km": 748.121,
+      "rel_speed_km_s": 11.013,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "JILIN-1 GAOFEN 03D51",
+      "debris_norad_id": 54252,
+      "tca_utc": "2026-12-19T22:50:00+00:00",
+      "min_dist_km": 749.428,
+      "rel_speed_km_s": 14.399,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4123",
+      "debris_norad_id": 53539,
+      "tca_utc": "2026-12-19T10:50:00+00:00",
+      "min_dist_km": 750.253,
+      "rel_speed_km_s": 14.745,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-2033",
+      "debris_norad_id": 47650,
+      "tca_utc": "2026-12-19T01:05:00+00:00",
+      "min_dist_km": 750.725,
+      "rel_speed_km_s": 7.796,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4275",
+      "debris_norad_id": 53008,
+      "tca_utc": "2026-12-19T02:45:00+00:00",
+      "min_dist_km": 752.374,
+      "rel_speed_km_s": 14.028,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "HAWK-3C",
+      "debris_norad_id": 48948,
+      "tca_utc": "2026-12-20T05:30:00+00:00",
+      "min_dist_km": 752.667,
+      "rel_speed_km_s": 14.625,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "JILIN-1 GAOFEN 3F",
+      "debris_norad_id": 46458,
+      "tca_utc": "2026-12-19T12:05:00+00:00",
+      "min_dist_km": 758.614,
+      "rel_speed_km_s": 8.407,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4049",
+      "debris_norad_id": 52840,
+      "tca_utc": "2026-12-19T08:45:00+00:00",
+      "min_dist_km": 759.894,
+      "rel_speed_km_s": 7.943,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4105",
+      "debris_norad_id": 53168,
+      "tca_utc": "2026-12-18T15:40:00+00:00",
+      "min_dist_km": 760.583,
+      "rel_speed_km_s": 10.24,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1609",
+      "debris_norad_id": 47621,
+      "tca_utc": "2026-12-20T03:25:00+00:00",
+      "min_dist_km": 761.152,
+      "rel_speed_km_s": 8.398,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4393",
+      "debris_norad_id": 53470,
+      "tca_utc": "2026-12-20T02:20:00+00:00",
+      "min_dist_km": 761.504,
+      "rel_speed_km_s": 4.94,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4394",
+      "debris_norad_id": 53467,
+      "tca_utc": "2026-12-19T00:50:00+00:00",
+      "min_dist_km": 762.056,
+      "rel_speed_km_s": 7.858,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3929",
+      "debris_norad_id": 52567,
+      "tca_utc": "2026-12-19T01:10:00+00:00",
+      "min_dist_km": 762.279,
+      "rel_speed_km_s": 14.62,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3509",
+      "debris_norad_id": 51737,
+      "tca_utc": "2026-12-20T01:40:00+00:00",
+      "min_dist_km": 762.949,
+      "rel_speed_km_s": 8.876,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1464",
+      "debris_norad_id": 45751,
+      "tca_utc": "2026-12-19T03:50:00+00:00",
+      "min_dist_km": 764.708,
+      "rel_speed_km_s": 14.677,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1609",
+      "debris_norad_id": 47621,
+      "tca_utc": "2026-12-20T02:30:00+00:00",
+      "min_dist_km": 766.928,
+      "rel_speed_km_s": 12.754,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1351",
+      "debris_norad_id": 45697,
+      "tca_utc": "2026-12-19T14:55:00+00:00",
+      "min_dist_km": 773.634,
+      "rel_speed_km_s": 5.888,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "MOMENTUS-X1",
+      "debris_norad_id": 44408,
+      "tca_utc": "2026-12-19T21:15:00+00:00",
+      "min_dist_km": 774.09,
+      "rel_speed_km_s": 6.321,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1255",
+      "debris_norad_id": 45399,
+      "tca_utc": "2026-12-18T16:35:00+00:00",
+      "min_dist_km": 775.687,
+      "rel_speed_km_s": 9.121,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "VIGORIDE-5",
+      "debris_norad_id": 55056,
+      "tca_utc": "2026-12-19T11:10:00+00:00",
+      "min_dist_km": 776.756,
+      "rel_speed_km_s": 8.161,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1609",
+      "debris_norad_id": 47621,
+      "tca_utc": "2026-12-19T09:30:00+00:00",
+      "min_dist_km": 776.967,
+      "rel_speed_km_s": 9.209,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "JILIN-1 GAOFEN 03D08",
+      "debris_norad_id": 54251,
+      "tca_utc": "2026-12-19T03:30:00+00:00",
+      "min_dist_km": 778.359,
+      "rel_speed_km_s": 14.569,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1502",
+      "debris_norad_id": 45764,
+      "tca_utc": "2026-12-20T00:05:00+00:00",
+      "min_dist_km": 782.801,
+      "rel_speed_km_s": 14.569,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4377",
+      "debris_norad_id": 53221,
+      "tca_utc": "2026-12-19T04:25:00+00:00",
+      "min_dist_km": 786.155,
+      "rel_speed_km_s": 5.217,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1166",
+      "debris_norad_id": 45060,
+      "tca_utc": "2026-12-19T14:20:00+00:00",
+      "min_dist_km": 790.331,
+      "rel_speed_km_s": 9.721,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4046",
+      "debris_norad_id": 52842,
+      "tca_utc": "2026-12-20T06:45:00+00:00",
+      "min_dist_km": 794.275,
+      "rel_speed_km_s": 10.387,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4043",
+      "debris_norad_id": 52836,
+      "tca_utc": "2026-12-19T18:55:00+00:00",
+      "min_dist_km": 794.791,
+      "rel_speed_km_s": 9.209,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4415",
+      "debris_norad_id": 53465,
+      "tca_utc": "2026-12-19T00:45:00+00:00",
+      "min_dist_km": 795.803,
+      "rel_speed_km_s": 6.067,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4651",
+      "debris_norad_id": 53729,
+      "tca_utc": "2026-12-18T16:10:00+00:00",
+      "min_dist_km": 799.093,
+      "rel_speed_km_s": 8.117,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1402",
+      "debris_norad_id": 45685,
+      "tca_utc": "2026-12-20T04:25:00+00:00",
+      "min_dist_km": 803.92,
+      "rel_speed_km_s": 6.044,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4426",
+      "debris_norad_id": 53484,
+      "tca_utc": "2026-12-20T03:50:00+00:00",
+      "min_dist_km": 804.785,
+      "rel_speed_km_s": 6.143,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4383",
+      "debris_norad_id": 53473,
+      "tca_utc": "2026-12-18T16:20:00+00:00",
+      "min_dist_km": 804.956,
+      "rel_speed_km_s": 6.631,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4294",
+      "debris_norad_id": 53176,
+      "tca_utc": "2026-12-19T00:35:00+00:00",
+      "min_dist_km": 805.653,
+      "rel_speed_km_s": 14.292,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4123",
+      "debris_norad_id": 53539,
+      "tca_utc": "2026-12-18T16:35:00+00:00",
+      "min_dist_km": 805.815,
+      "rel_speed_km_s": 13.524,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3401",
+      "debris_norad_id": 51465,
+      "tca_utc": "2026-12-20T07:05:00+00:00",
+      "min_dist_km": 805.898,
+      "rel_speed_km_s": 7.303,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4689",
+      "debris_norad_id": 53590,
+      "tca_utc": "2026-12-19T04:55:00+00:00",
+      "min_dist_km": 806.323,
+      "rel_speed_km_s": 11.102,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4263",
+      "debris_norad_id": 53010,
+      "tca_utc": "2026-12-19T07:00:00+00:00",
+      "min_dist_km": 810.264,
+      "rel_speed_km_s": 13.981,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4431",
+      "debris_norad_id": 53486,
+      "tca_utc": "2026-12-18T13:45:00+00:00",
+      "min_dist_km": 810.455,
+      "rel_speed_km_s": 7.661,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4398",
+      "debris_norad_id": 53466,
+      "tca_utc": "2026-12-19T03:20:00+00:00",
+      "min_dist_km": 810.645,
+      "rel_speed_km_s": 7.571,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "GLOBAL-4",
+      "debris_norad_id": 44499,
+      "tca_utc": "2026-12-18T20:05:00+00:00",
+      "min_dist_km": 813.96,
+      "rel_speed_km_s": 14.266,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4410",
+      "debris_norad_id": 53204,
+      "tca_utc": "2026-12-19T01:05:00+00:00",
+      "min_dist_km": 814.386,
+      "rel_speed_km_s": 6.605,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4091",
+      "debris_norad_id": 52830,
+      "tca_utc": "2026-12-18T13:05:00+00:00",
+      "min_dist_km": 816.439,
+      "rel_speed_km_s": 11.779,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1555",
+      "debris_norad_id": 46032,
+      "tca_utc": "2026-12-18T13:05:00+00:00",
+      "min_dist_km": 816.695,
+      "rel_speed_km_s": 13.941,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4555",
+      "debris_norad_id": 53572,
+      "tca_utc": "2026-12-19T17:25:00+00:00",
+      "min_dist_km": 820.737,
+      "rel_speed_km_s": 7.038,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-2245",
+      "debris_norad_id": 48589,
+      "tca_utc": "2026-12-18T23:20:00+00:00",
+      "min_dist_km": 824.39,
+      "rel_speed_km_s": 14.563,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3997",
+      "debris_norad_id": 52609,
+      "tca_utc": "2026-12-19T18:50:00+00:00",
+      "min_dist_km": 825.995,
+      "rel_speed_km_s": 6.269,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "RAVAN",
+      "debris_norad_id": 41849,
+      "tca_utc": "2026-12-18T19:15:00+00:00",
+      "min_dist_km": 827.672,
+      "rel_speed_km_s": 11.602,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1266",
+      "debris_norad_id": 45383,
+      "tca_utc": "2026-12-18T22:30:00+00:00",
+      "min_dist_km": 827.744,
+      "rel_speed_km_s": 11.63,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1464",
+      "debris_norad_id": 45751,
+      "tca_utc": "2026-12-19T19:25:00+00:00",
+      "min_dist_km": 828.348,
+      "rel_speed_km_s": 13.089,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4385",
+      "debris_norad_id": 53198,
+      "tca_utc": "2026-12-19T06:05:00+00:00",
+      "min_dist_km": 833.904,
+      "rel_speed_km_s": 5.216,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4555",
+      "debris_norad_id": 53572,
+      "tca_utc": "2026-12-19T07:00:00+00:00",
+      "min_dist_km": 834.659,
+      "rel_speed_km_s": 12.189,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-2033",
+      "debris_norad_id": 47650,
+      "tca_utc": "2026-12-20T07:35:00+00:00",
+      "min_dist_km": 834.95,
+      "rel_speed_km_s": 7.689,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "JILIN-1 GAOFEN 03D08",
+      "debris_norad_id": 54251,
+      "tca_utc": "2026-12-18T17:10:00+00:00",
+      "min_dist_km": 838.629,
+      "rel_speed_km_s": 10.494,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "HAWK-3B",
+      "debris_norad_id": 48931,
+      "tca_utc": "2026-12-18T21:20:00+00:00",
+      "min_dist_km": 839.994,
+      "rel_speed_km_s": 14.152,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-2245",
+      "debris_norad_id": 48589,
+      "tca_utc": "2026-12-19T13:40:00+00:00",
+      "min_dist_km": 840.664,
+      "rel_speed_km_s": 10.52,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1166",
+      "debris_norad_id": 45060,
+      "tca_utc": "2026-12-20T02:10:00+00:00",
+      "min_dist_km": 847.215,
+      "rel_speed_km_s": 13.787,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-2190",
+      "debris_norad_id": 48564,
+      "tca_utc": "2026-12-18T18:20:00+00:00",
+      "min_dist_km": 847.413,
+      "rel_speed_km_s": 10.565,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3979",
+      "debris_norad_id": 52608,
+      "tca_utc": "2026-12-18T17:40:00+00:00",
+      "min_dist_km": 847.645,
+      "rel_speed_km_s": 6.383,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1351",
+      "debris_norad_id": 45697,
+      "tca_utc": "2026-12-18T15:15:00+00:00",
+      "min_dist_km": 847.665,
+      "rel_speed_km_s": 7.581,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-5036",
+      "debris_norad_id": 53917,
+      "tca_utc": "2026-12-19T03:50:00+00:00",
+      "min_dist_km": 849.823,
+      "rel_speed_km_s": 7.764,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3052",
+      "debris_norad_id": 49165,
+      "tca_utc": "2026-12-18T15:45:00+00:00",
+      "min_dist_km": 853.59,
+      "rel_speed_km_s": 11.207,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "DRAGRACER 2 (AUGURY)",
+      "debris_norad_id": 46955,
+      "tca_utc": "2026-12-18T16:10:00+00:00",
+      "min_dist_km": 857.475,
+      "rel_speed_km_s": 14.227,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "SL-3 R/B",
+      "debris_norad_id": 5118,
+      "tca_utc": "2026-12-20T01:20:00+00:00",
+      "min_dist_km": 857.592,
+      "rel_speed_km_s": 3.546,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "HAWK-3C",
+      "debris_norad_id": 48948,
+      "tca_utc": "2026-12-18T17:40:00+00:00",
+      "min_dist_km": 858.75,
+      "rel_speed_km_s": 14.643,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4388",
+      "debris_norad_id": 53651,
+      "tca_utc": "2026-12-19T13:35:00+00:00",
+      "min_dist_km": 862.389,
+      "rel_speed_km_s": 14.27,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-2155",
+      "debris_norad_id": 48557,
+      "tca_utc": "2026-12-20T07:05:00+00:00",
+      "min_dist_km": 862.667,
+      "rel_speed_km_s": 14.37,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4415",
+      "debris_norad_id": 53465,
+      "tca_utc": "2026-12-19T06:50:00+00:00",
+      "min_dist_km": 866.295,
+      "rel_speed_km_s": 5.332,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3942",
+      "debris_norad_id": 52563,
+      "tca_utc": "2026-12-19T10:40:00+00:00",
+      "min_dist_km": 871.842,
+      "rel_speed_km_s": 11.758,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-5021",
+      "debris_norad_id": 53902,
+      "tca_utc": "2026-12-19T11:30:00+00:00",
+      "min_dist_km": 871.858,
+      "rel_speed_km_s": 6.623,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4758",
+      "debris_norad_id": 53820,
+      "tca_utc": "2026-12-19T21:30:00+00:00",
+      "min_dist_km": 872.046,
+      "rel_speed_km_s": 8.294,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4690",
+      "debris_norad_id": 53604,
+      "tca_utc": "2026-12-18T12:40:00+00:00",
+      "min_dist_km": 874.478,
+      "rel_speed_km_s": 8.767,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4275",
+      "debris_norad_id": 53008,
+      "tca_utc": "2026-12-18T22:55:00+00:00",
+      "min_dist_km": 875.455,
+      "rel_speed_km_s": 9.747,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1356",
+      "debris_norad_id": 45564,
+      "tca_utc": "2026-12-20T05:50:00+00:00",
+      "min_dist_km": 876.369,
+      "rel_speed_km_s": 11.467,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4549",
+      "debris_norad_id": 53433,
+      "tca_utc": "2026-12-19T01:05:00+00:00",
+      "min_dist_km": 877.376,
+      "rel_speed_km_s": 14.448,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1365",
+      "debris_norad_id": 45590,
+      "tca_utc": "2026-12-19T22:15:00+00:00",
+      "min_dist_km": 877.821,
+      "rel_speed_km_s": 8.974,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3941",
+      "debris_norad_id": 52638,
+      "tca_utc": "2026-12-18T18:35:00+00:00",
+      "min_dist_km": 877.867,
+      "rel_speed_km_s": 7.289,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1166",
+      "debris_norad_id": 45060,
+      "tca_utc": "2026-12-19T00:35:00+00:00",
+      "min_dist_km": 880.031,
+      "rel_speed_km_s": 13.206,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4432",
+      "debris_norad_id": 53487,
+      "tca_utc": "2026-12-19T15:20:00+00:00",
+      "min_dist_km": 883.703,
+      "rel_speed_km_s": 5.386,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3052",
+      "debris_norad_id": 49165,
+      "tca_utc": "2026-12-20T06:25:00+00:00",
+      "min_dist_km": 884.994,
+      "rel_speed_km_s": 14.906,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-2245",
+      "debris_norad_id": 48589,
+      "tca_utc": "2026-12-19T11:45:00+00:00",
+      "min_dist_km": 885.113,
+      "rel_speed_km_s": 14.225,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4270",
+      "debris_norad_id": 52863,
+      "tca_utc": "2026-12-18T23:35:00+00:00",
+      "min_dist_km": 885.711,
+      "rel_speed_km_s": 13.877,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3941",
+      "debris_norad_id": 52638,
+      "tca_utc": "2026-12-18T21:55:00+00:00",
+      "min_dist_km": 885.883,
+      "rel_speed_km_s": 7.73,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-5704",
+      "debris_norad_id": 55486,
+      "tca_utc": "2026-12-19T14:45:00+00:00",
+      "min_dist_km": 887.917,
+      "rel_speed_km_s": 13.267,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3974",
+      "debris_norad_id": 52634,
+      "tca_utc": "2026-12-20T02:05:00+00:00",
+      "min_dist_km": 888.84,
+      "rel_speed_km_s": 8.023,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4676",
+      "debris_norad_id": 53598,
+      "tca_utc": "2026-12-18T16:55:00+00:00",
+      "min_dist_km": 889.864,
+      "rel_speed_km_s": 8.132,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4105",
+      "debris_norad_id": 53168,
+      "tca_utc": "2026-12-19T19:20:00+00:00",
+      "min_dist_km": 892.38,
+      "rel_speed_km_s": 14.144,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-5040",
+      "debris_norad_id": 53914,
+      "tca_utc": "2026-12-20T12:00:00+00:00",
+      "min_dist_km": 896.687,
+      "rel_speed_km_s": 5.946,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4208",
+      "debris_norad_id": 52844,
+      "tca_utc": "2026-12-18T22:30:00+00:00",
+      "min_dist_km": 898.378,
+      "rel_speed_km_s": 10.919,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3997",
+      "debris_norad_id": 52609,
+      "tca_utc": "2026-12-19T01:20:00+00:00",
+      "min_dist_km": 898.949,
+      "rel_speed_km_s": 6.365,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4394",
+      "debris_norad_id": 53467,
+      "tca_utc": "2026-12-18T19:40:00+00:00",
+      "min_dist_km": 905.731,
+      "rel_speed_km_s": 8.523,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4651",
+      "debris_norad_id": 53729,
+      "tca_utc": "2026-12-20T06:05:00+00:00",
+      "min_dist_km": 906.021,
+      "rel_speed_km_s": 5.917,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3401",
+      "debris_norad_id": 51465,
+      "tca_utc": "2026-12-18T20:20:00+00:00",
+      "min_dist_km": 910.806,
+      "rel_speed_km_s": 7.04,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1356",
+      "debris_norad_id": 45564,
+      "tca_utc": "2026-12-20T00:00:00+00:00",
+      "min_dist_km": 910.838,
+      "rel_speed_km_s": 7.536,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4549",
+      "debris_norad_id": 53433,
+      "tca_utc": "2026-12-19T07:00:00+00:00",
+      "min_dist_km": 917.788,
+      "rel_speed_km_s": 14.516,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4431",
+      "debris_norad_id": 53486,
+      "tca_utc": "2026-12-19T06:55:00+00:00",
+      "min_dist_km": 921.412,
+      "rel_speed_km_s": 12.82,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3974",
+      "debris_norad_id": 52634,
+      "tca_utc": "2026-12-18T20:15:00+00:00",
+      "min_dist_km": 922.557,
+      "rel_speed_km_s": 7.088,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1304",
+      "debris_norad_id": 45376,
+      "tca_utc": "2026-12-20T03:20:00+00:00",
+      "min_dist_km": 924.485,
+      "rel_speed_km_s": 12.412,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4294",
+      "debris_norad_id": 53176,
+      "tca_utc": "2026-12-20T11:30:00+00:00",
+      "min_dist_km": 929.044,
+      "rel_speed_km_s": 12.089,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4049",
+      "debris_norad_id": 52840,
+      "tca_utc": "2026-12-20T03:20:00+00:00",
+      "min_dist_km": 939.889,
+      "rel_speed_km_s": 8.084,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4435",
+      "debris_norad_id": 53502,
+      "tca_utc": "2026-12-19T23:45:00+00:00",
+      "min_dist_km": 940.51,
+      "rel_speed_km_s": 12.819,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4030",
+      "debris_norad_id": 52698,
+      "tca_utc": "2026-12-20T06:20:00+00:00",
+      "min_dist_km": 940.574,
+      "rel_speed_km_s": 11.86,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1308",
+      "debris_norad_id": 45419,
+      "tca_utc": "2026-12-19T03:30:00+00:00",
+      "min_dist_km": 941.685,
+      "rel_speed_km_s": 7.38,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-2033",
+      "debris_norad_id": 47650,
+      "tca_utc": "2026-12-19T11:20:00+00:00",
+      "min_dist_km": 942.994,
+      "rel_speed_km_s": 12.08,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3974",
+      "debris_norad_id": 52634,
+      "tca_utc": "2026-12-18T23:45:00+00:00",
+      "min_dist_km": 944.674,
+      "rel_speed_km_s": 6.278,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4137",
+      "debris_norad_id": 53031,
+      "tca_utc": "2026-12-19T08:40:00+00:00",
+      "min_dist_km": 947.704,
+      "rel_speed_km_s": 13.344,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-2219",
+      "debris_norad_id": 48569,
+      "tca_utc": "2026-12-20T06:00:00+00:00",
+      "min_dist_km": 949.207,
+      "rel_speed_km_s": 14.24,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1266",
+      "debris_norad_id": 45383,
+      "tca_utc": "2026-12-19T17:55:00+00:00",
+      "min_dist_km": 951.004,
+      "rel_speed_km_s": 11.715,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-2245",
+      "debris_norad_id": 48589,
+      "tca_utc": "2026-12-19T06:10:00+00:00",
+      "min_dist_km": 954.639,
+      "rel_speed_km_s": 14.392,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-1351",
+      "debris_norad_id": 45697,
+      "tca_utc": "2026-12-20T00:15:00+00:00",
+      "min_dist_km": 962.909,
+      "rel_speed_km_s": 6.519,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4270",
+      "debris_norad_id": 52863,
+      "tca_utc": "2026-12-20T10:05:00+00:00",
+      "min_dist_km": 963.446,
+      "rel_speed_km_s": 10.01,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4747",
+      "debris_norad_id": 53832,
+      "tca_utc": "2026-12-20T00:10:00+00:00",
+      "min_dist_km": 971.256,
+      "rel_speed_km_s": 5.966,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4105",
+      "debris_norad_id": 53168,
+      "tca_utc": "2026-12-19T02:15:00+00:00",
+      "min_dist_km": 973.698,
+      "rel_speed_km_s": 13.805,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4651",
+      "debris_norad_id": 53729,
+      "tca_utc": "2026-12-19T14:55:00+00:00",
+      "min_dist_km": 973.777,
+      "rel_speed_km_s": 8.342,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3929",
+      "debris_norad_id": 52567,
+      "tca_utc": "2026-12-18T16:30:00+00:00",
+      "min_dist_km": 979.55,
+      "rel_speed_km_s": 13.666,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3942",
+      "debris_norad_id": 52563,
+      "tca_utc": "2026-12-19T23:20:00+00:00",
+      "min_dist_km": 986.323,
+      "rel_speed_km_s": 14.695,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3718",
+      "debris_norad_id": 52132,
+      "tca_utc": "2026-12-19T12:55:00+00:00",
+      "min_dist_km": 987.637,
+      "rel_speed_km_s": 13.176,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4030",
+      "debris_norad_id": 52698,
+      "tca_utc": "2026-12-20T03:45:00+00:00",
+      "min_dist_km": 988.177,
+      "rel_speed_km_s": 12.165,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4366",
+      "debris_norad_id": 53227,
+      "tca_utc": "2026-12-18T12:50:00+00:00",
+      "min_dist_km": 995.325,
+      "rel_speed_km_s": 8.892,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4398",
+      "debris_norad_id": 53466,
+      "tca_utc": "2026-12-19T07:45:00+00:00",
+      "min_dist_km": 995.586,
+      "rel_speed_km_s": 12.744,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1502",
+      "debris_norad_id": 45764,
+      "tca_utc": "2026-12-20T06:20:00+00:00",
+      "min_dist_km": 996.065,
+      "rel_speed_km_s": 13.95,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "JILIN-1 GAOFEN 03D51",
+      "debris_norad_id": 54252,
+      "tca_utc": "2026-12-19T02:25:00+00:00",
+      "min_dist_km": 1001.951,
+      "rel_speed_km_s": 10.766,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-5177",
+      "debris_norad_id": 54090,
+      "tca_utc": "2026-12-19T23:10:00+00:00",
+      "min_dist_km": 1003.483,
+      "rel_speed_km_s": 7.319,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1308",
+      "debris_norad_id": 45419,
+      "tca_utc": "2026-12-19T15:30:00+00:00",
+      "min_dist_km": 1006.482,
+      "rel_speed_km_s": 12.317,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "GLOBAL-4",
+      "debris_norad_id": 44499,
+      "tca_utc": "2026-12-19T01:55:00+00:00",
+      "min_dist_km": 1010.88,
+      "rel_speed_km_s": 14.346,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1771",
+      "debris_norad_id": 46384,
+      "tca_utc": "2026-12-18T15:15:00+00:00",
+      "min_dist_km": 1014.712,
+      "rel_speed_km_s": 7.75,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4279",
+      "debris_norad_id": 53018,
+      "tca_utc": "2026-12-19T02:40:00+00:00",
+      "min_dist_km": 1017.546,
+      "rel_speed_km_s": 12.916,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3979",
+      "debris_norad_id": 52608,
+      "tca_utc": "2026-12-20T11:50:00+00:00",
+      "min_dist_km": 1024.78,
+      "rel_speed_km_s": 6.497,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4385",
+      "debris_norad_id": 53198,
+      "tca_utc": "2026-12-18T12:05:00+00:00",
+      "min_dist_km": 1025.217,
+      "rel_speed_km_s": 2.079,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4747",
+      "debris_norad_id": 53832,
+      "tca_utc": "2026-12-19T17:30:00+00:00",
+      "min_dist_km": 1025.801,
+      "rel_speed_km_s": 5.891,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4690",
+      "debris_norad_id": 53604,
+      "tca_utc": "2026-12-19T07:30:00+00:00",
+      "min_dist_km": 1025.924,
+      "rel_speed_km_s": 9.595,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4385",
+      "debris_norad_id": 53198,
+      "tca_utc": "2026-12-19T19:00:00+00:00",
+      "min_dist_km": 1027.582,
+      "rel_speed_km_s": 8.319,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "FENGYUN 1C DEB",
+      "debris_norad_id": 32203,
+      "tca_utc": "2026-12-20T09:55:00+00:00",
+      "min_dist_km": 1031.134,
+      "rel_speed_km_s": 13.353,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-3706",
+      "debris_norad_id": 52105,
+      "tca_utc": "2026-12-19T08:40:00+00:00",
+      "min_dist_km": 1041.031,
+      "rel_speed_km_s": 13.329,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3973",
+      "debris_norad_id": 52645,
+      "tca_utc": "2026-12-18T15:20:00+00:00",
+      "min_dist_km": 1049.945,
+      "rel_speed_km_s": 6.147,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-5040",
+      "debris_norad_id": 53914,
+      "tca_utc": "2026-12-20T06:45:00+00:00",
+      "min_dist_km": 1054.704,
+      "rel_speed_km_s": 8.885,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3706",
+      "debris_norad_id": 52105,
+      "tca_utc": "2026-12-19T02:40:00+00:00",
+      "min_dist_km": 1055.978,
+      "rel_speed_km_s": 13.687,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-3941",
+      "debris_norad_id": 52638,
+      "tca_utc": "2026-12-18T22:05:00+00:00",
+      "min_dist_km": 1057.83,
+      "rel_speed_km_s": 6.161,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-3973",
+      "debris_norad_id": 52645,
+      "tca_utc": "2026-12-19T00:35:00+00:00",
+      "min_dist_km": 1058.766,
+      "rel_speed_km_s": 7.697,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3929",
+      "debris_norad_id": 52567,
+      "tca_utc": "2026-12-18T20:40:00+00:00",
+      "min_dist_km": 1059.634,
+      "rel_speed_km_s": 11.023,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4403",
+      "debris_norad_id": 53197,
+      "tca_utc": "2026-12-18T20:55:00+00:00",
+      "min_dist_km": 1064.95,
+      "rel_speed_km_s": 5.272,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4043",
+      "debris_norad_id": 52836,
+      "tca_utc": "2026-12-19T01:00:00+00:00",
+      "min_dist_km": 1075.14,
+      "rel_speed_km_s": 9.998,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3973",
+      "debris_norad_id": 52645,
+      "tca_utc": "2026-12-19T18:45:00+00:00",
+      "min_dist_km": 1079.217,
+      "rel_speed_km_s": 8.23,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4692",
+      "debris_norad_id": 53603,
+      "tca_utc": "2026-12-19T06:30:00+00:00",
+      "min_dist_km": 1079.393,
+      "rel_speed_km_s": 5.987,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-1308",
+      "debris_norad_id": 45419,
+      "tca_utc": "2026-12-18T22:55:00+00:00",
+      "min_dist_km": 1095.849,
+      "rel_speed_km_s": 14.692,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3974",
+      "debris_norad_id": 52634,
+      "tca_utc": "2026-12-19T02:30:00+00:00",
+      "min_dist_km": 1105.692,
+      "rel_speed_km_s": 7.479,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4758",
+      "debris_norad_id": 53820,
+      "tca_utc": "2026-12-18T21:55:00+00:00",
+      "min_dist_km": 1115.909,
+      "rel_speed_km_s": 5.995,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 15",
+      "asset_norad_id": 25338,
+      "debris_name": "STARLINK-4394",
+      "debris_norad_id": 53467,
+      "tca_utc": "2026-12-20T09:50:00+00:00",
+      "min_dist_km": 1122.095,
+      "rel_speed_km_s": 13.359,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4397",
+      "debris_norad_id": 53205,
+      "tca_utc": "2026-12-19T08:10:00+00:00",
+      "min_dist_km": 1131.193,
+      "rel_speed_km_s": 8.466,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-5040",
+      "debris_norad_id": 53914,
+      "tca_utc": "2026-12-20T07:00:00+00:00",
+      "min_dist_km": 1137.319,
+      "rel_speed_km_s": 6.01,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "JILIN-1 GAOFEN 03D51",
+      "debris_norad_id": 54252,
+      "tca_utc": "2026-12-19T21:15:00+00:00",
+      "min_dist_km": 1144.08,
+      "rel_speed_km_s": 10.181,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "DRAGRACER 2 (AUGURY)",
+      "debris_norad_id": 46955,
+      "tca_utc": "2026-12-19T23:45:00+00:00",
+      "min_dist_km": 1160.014,
+      "rel_speed_km_s": 14.021,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-2155",
+      "debris_norad_id": 48557,
+      "tca_utc": "2026-12-20T06:40:00+00:00",
+      "min_dist_km": 1166.934,
+      "rel_speed_km_s": 10.437,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-4692",
+      "debris_norad_id": 53603,
+      "tca_utc": "2026-12-20T10:40:00+00:00",
+      "min_dist_km": 1167.791,
+      "rel_speed_km_s": 9.031,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-5036",
+      "debris_norad_id": 53917,
+      "tca_utc": "2026-12-18T16:55:00+00:00",
+      "min_dist_km": 1179.778,
+      "rel_speed_km_s": 6.15,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-5704",
+      "debris_norad_id": 55486,
+      "tca_utc": "2026-12-19T23:55:00+00:00",
+      "min_dist_km": 1210.234,
+      "rel_speed_km_s": 10.119,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-3706",
+      "debris_norad_id": 52105,
+      "tca_utc": "2026-12-19T20:35:00+00:00",
+      "min_dist_km": 1229.432,
+      "rel_speed_km_s": 8.755,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "HAWK-3C",
+      "debris_norad_id": 48948,
+      "tca_utc": "2026-12-19T15:50:00+00:00",
+      "min_dist_km": 1234.08,
+      "rel_speed_km_s": 12.945,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4123",
+      "debris_norad_id": 53539,
+      "tca_utc": "2026-12-19T23:05:00+00:00",
+      "min_dist_km": 1246.075,
+      "rel_speed_km_s": 13.488,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4393",
+      "debris_norad_id": 53470,
+      "tca_utc": "2026-12-18T12:20:00+00:00",
+      "min_dist_km": 1278.368,
+      "rel_speed_km_s": 6.045,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4263",
+      "debris_norad_id": 53010,
+      "tca_utc": "2026-12-19T14:25:00+00:00",
+      "min_dist_km": 1329.301,
+      "rel_speed_km_s": 9.739,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "GLOBAL-4",
+      "debris_norad_id": 44499,
+      "tca_utc": "2026-12-18T12:10:00+00:00",
+      "min_dist_km": 1351.043,
+      "rel_speed_km_s": 10.062,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4268",
+      "debris_norad_id": 53183,
+      "tca_utc": "2026-12-19T06:00:00+00:00",
+      "min_dist_km": 1351.1,
+      "rel_speed_km_s": 11.579,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 19",
+      "asset_norad_id": 33591,
+      "debris_name": "STARLINK-4555",
+      "debris_norad_id": 53572,
+      "tca_utc": "2026-12-18T12:10:00+00:00",
+      "min_dist_km": 1368.029,
+      "rel_speed_km_s": 12.785,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "HAWK-3B",
+      "debris_norad_id": 48931,
+      "tca_utc": "2026-12-19T10:25:00+00:00",
+      "min_dist_km": 1426.04,
+      "rel_speed_km_s": 12.428,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "NOAA 18",
+      "asset_norad_id": 28654,
+      "debris_name": "STARLINK-1351",
+      "debris_norad_id": 45697,
+      "tca_utc": "2026-12-20T06:15:00+00:00",
+      "min_dist_km": 1440.865,
+      "rel_speed_km_s": 6.965,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1166",
+      "debris_norad_id": 45060,
+      "tca_utc": "2026-12-18T12:20:00+00:00",
+      "min_dist_km": 1708.462,
+      "rel_speed_km_s": 11.958,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-4368",
+      "debris_norad_id": 53234,
+      "tca_utc": "2026-12-20T11:20:00+00:00",
+      "min_dist_km": 1803.928,
+      "rel_speed_km_s": 7.429,
+      "risk_tier": "LOW"
+    },
+    {
+      "asset_name": "ISS (ZARYA)",
+      "asset_norad_id": 25544,
+      "debris_name": "STARLINK-1555",
+      "debris_norad_id": 46032,
+      "tca_utc": "2026-12-20T11:20:00+00:00",
+      "min_dist_km": 1836.809,
+      "rel_speed_km_s": 10.6,
+      "risk_tier": "LOW"
+    }
+  ]
+}

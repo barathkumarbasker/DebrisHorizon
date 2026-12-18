@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project DebrisHorizon — Conjunction & Risk Radar</title>
+  <style>
+    :root {
+      --bg: #0b101b;
+      --panel: #121a2b;
+      --panel-2: #182238;
+      --border: #25324d;
+      --text: #e6edf7;
+      --muted: #8fa1be;
+      --high: #ff4d5a;
+      --med: #f59e0b;
+      --low: #38bdf8;
+      --ok: #22c55e;
+      --accent: #60a5fa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.4;
+      padding: 18px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    header h1 { font-size: 1.25rem; letter-spacing: 0.3px; }
+    header p { color: var(--muted); font-size: 0.85rem; }
+    .file-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .file-btn:hover { border-color: var(--accent); }
+    .file-btn input { display: none; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .kpi {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .kpi .label { color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.6px; }
+    .kpi .val { font-size: 1.35rem; font-weight: 700; margin-top: 4px; }
+    .kpi.high .val { color: var(--high); }
+    .kpi.med .val { color: var(--med); }
+    .kpi.low .val { color: var(--low); }
+
+    .controls {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .ctrl label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .ctrl label strong { color: var(--text); }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+    select, input[type="text"] {
+      width: 100%;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 10px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 960px) { .main-grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .card h2 {
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--text);
+    }
+    .legend { font-size: 0.72rem; color: var(--muted); font-weight: 400; }
+
+    #scatter-wrap { position: relative; width: 100%; height: 310px; }
+    svg#scatter { width: 100%; height: 100%; display: block; background: #0e1525; border-radius: 8px; }
+    .tooltip {
+      position: fixed;
+      pointer-events: none;
+      background: #0b101b;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 0.76rem;
+      color: var(--text);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+      display: none;
+      z-index: 999;
+      max-width: 260px;
+    }
+
+    .detail-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+    }
+    .detail-row span { color: var(--muted); }
+    .detail-row strong { text-align: right; word-break: break-word; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    .badge.HIGH { background: rgba(255,77,90,0.18); color: var(--high); border: 1px solid rgba(255,77,90,0.45); }
+    .badge.MEDIUM { background: rgba(245,158,11,0.18); color: var(--med); border: 1px solid rgba(245,158,11,0.45); }
+    .badge.LOW { background: rgba(56,189,248,0.18); color: var(--low); border: 1px solid rgba(56,189,248,0.45); }
+
+    .speed-pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 0.75rem;
+      font-variant-numeric: tabular-nums;
+      background: var(--panel-2);
+    }
+
+    .table-wrap { overflow-x: auto; max-height: 410px; overflow-y: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th {
+      position: sticky;
+      top: 0;
+      background: var(--panel-2);
+      color: var(--muted);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      z-index: 2;
+    }
+    tbody tr { cursor: pointer; transition: background 0.12s; }
+    tbody tr:hover { background: rgba(96,165,250,0.08); }
+    tbody tr.selected { background: rgba(96,165,250,0.18); }
+    .empty { text-align: center; color: var(--muted); padding: 24px; }
+    #status { font-size: 0.78rem; color: var(--muted); margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Project DebrisHorizon — Conjunction &amp; Risk Radar</h1>
+      <p>Offline SGP4 screening dashboard • Live miss-distance thresholds &amp; kinetic-energy context</p>
+    </div>
+    <label class="file-btn">
+      Load JSON Snapshot
+      <input type="file" id="jsonFile" accept=".json,application/json" />
+    </label>
+  </header>
+
+  <section class="kpi-grid">
+    <div class="kpi"><div class="label">Pairs Evaluated</div><div class="val" id="kpi-pairs">—</div></div>
+    <div class="kpi"><div class="label">Step Errors Skipped</div><div class="val" id="kpi-errors">—</div></div>
+    <div class="kpi"><div class="label">Active Alerts</div><div class="val" id="kpi-total">—</div></div>
+    <div class="kpi high"><div class="label">High Risk</div><div class="val" id="kpi-high">—</div></div>
+    <div class="kpi med"><div class="label">Medium Risk</div><div class="val" id="kpi-med">—</div></div>
+    <div class="kpi low"><div class="label">Low / Watch</div><div class="val" id="kpi-low">—</div></div>
+    <div class="kpi"><div class="label">Tightest Pass</div><div class="val" id="kpi-min">—</div></div>
+    <div class="kpi"><div class="label">Max Rel Speed</div><div class="val" id="kpi-speed">—</div></div>
+  </section>
+
+  <section class="controls">
+    <div class="ctrl">
+      <label>High Risk (&lt; km) <strong id="lbl-high">50 km</strong></label>
+      <input type="range" id="rng-high" min="5" max="500" step="5" value="50" />
+    </div>
+    <div class="ctrl">
+      <label>Medium Risk (&lt; km) <strong id="lbl-med">250 km</strong></label>
+      <input type="range" id="rng-med" min="10" max="800" step="10" value="250" />
+    </div>
+    <div class="ctrl">
+      <label>Low / Watch (&le; km) <strong id="lbl-low">1000 km</strong></label>
+      <input type="range" id="rng-low" min="50" max="1500" step="10" value="1000" />
+    </div>
+    <div class="ctrl">
+      <label>Protected Asset</label>
+      <select id="flt-asset"><option value="ALL">All Assets</option></select>
+    </div>
+    <div class="ctrl">
+      <label>Debris Category</label>
+      <select id="flt-type">
+        <option value="ALL">All Objects</option>
+        <option value="STARLINK">STARLINK</option>
+        <option value="DEB">Debris (DEB)</option>
+        <option value="R/B">Rocket Body (R/B)</option>
+        <option value="OTHER">Other</option>
+      </select>
+    </div>
+    <div class="ctrl">
+      <label>Search Name / NORAD ID</label>
+      <input type="text" id="flt-search" placeholder="e.g. 46955 or FENGYUN" />
+    </div>
+    <div class="ctrl">
+      <label>Sort By</label>
+      <select id="flt-sort">
+        <option value="RISK">Risk + Distance</option>
+        <option value="SPEED">Relative Speed (High → Low)</option>
+        <option value="TCA">Earliest TCA</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="main-grid">
+    <div class="card">
+      <h2>
+        TCA vs. Miss Distance (km)
+        <span class="legend">Color: blue &lt;3 • amber 3–10 • red &ge;10 km/s</span>
+      </h2>
+      <div id="scatter-wrap">
+        <svg id="scatter" viewBox="0 0 680 300" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+      <div id="status">Loading ../outputs/demo_24h.json ...</div>
+    </div>
+
+    <div class="card">
+      <h2>Event Inspector</h2>
+      <div id="inspector" class="detail-box">
+        <p class="empty">Click any dot on the plot or row in the table to inspect full encounter details.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Conjunction Alerts <span class="legend" id="table-count">0 shown</span></h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tier</th>
+            <th>Min Dist (km)</th>
+            <th>Rel Speed (km/s)</th>
+            <th>TCA (UTC)</th>
+            <th>Asset</th>
+            <th>Debris / Secondary</th>
+            <th>NORAD IDs</th>
+          </tr>
+        </thead>
+        <tbody id="alert-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="tooltip" id="tooltip"></div>
+
+  <script>
+    const state = {
+      raw: null,
+      alerts: [],
+      stats: {},
+      selectedKey: null,
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function classifyCategory(name) {
+      const n = (name || "").toUpperCase();
+      if (n.includes("STARLINK")) return "STARLINK";
+      if (n.includes("DEB")) return "DEB";
+      if (n.includes("R/B")) return "R/B";
+      return "OTHER";
+    }
+
+    function speedColor(v) {
+      if (v >= 10) return "#ff4d5a";
+      if (v >= 3) return "#f59e0b";
+      return "#38bdf8";
+    }
+
+    function tierRank(t) {
+      return t === "HIGH" ? 0 : t === "MEDIUM" ? 1 : 2;
+    }
+
+    function eventKey(a) {
+      return `${a.asset_norad_id}-${a.debris_norad_id}-${a.tca_utc}`;
+    }
+
+    function hydratePayload(data, sourceLabel) {
+      state.raw = data;
+      state.alerts = Array.isArray(data.alerts) ? data.alerts : [];
+      state.stats = data.stats || {};
+
+      // Populate asset dropdown dynamically
+      const assets = [...new Set(state.alerts.map(a => a.asset_name))].sort();
+      const sel = $("flt-asset");
+      sel.innerHTML = `<option value="ALL">All Assets</option>` +
+        assets.map(name => `<option value="${name}">${name}</option>`).join("");
+
+      if (data.thresholds_km) {
+        const { high, medium, low } = data.thresholds_km;
+        if (high != null) $("rng-high").value = high;
+        if (medium != null) $("rng-med").value = medium;
+        if (low != null) $("rng-low").value = low;
+      }
+
+      $("status").textContent = `Loaded ${state.alerts.length} candidate events from ${sourceLabel}`;
+      state.selectedKey = state.alerts.length ? eventKey(state.alerts[0]) : null;
+      render();
+    }
+
+    function getThresholds(changedId) {
+      let h = Number($("rng-high").value);
+      let m = Number($("rng-med").value);
+      let l = Number($("rng-low").value);
+      if (changedId === "rng-high" && h >= m) m = h + 10;
+      if (changedId === "rng-med") {
+        if (m <= h) h = Math.max(5, m - 10);
+        if (m > l) l = m;
+      }
+      if (changedId === "rng-low" && l < m) m = Math.max(h + 10, l);
+      if (m > l) l = m;
+      $("rng-high").value = h;
+      $("rng-med").value = m;
+      $("rng-low").value = l;
+      $("lbl-high").textContent = `${h} km`;
+      $("lbl-med").textContent = `${m} km`;
+      $("lbl-low").textContent = `${l} km`;
+      return { h, m, l };
+    }
+
+    function renderInspector(item) {
+      const box = $("inspector");
+      if (!item) {
+        box.innerHTML = `<p class="empty">No matching event selected.</p>`;
+        return;
+      }
+      const speedTag = item.rel_speed_km_s >= 10
+        ? "High-energy crossing"
+        : item.rel_speed_km_s >= 3
+          ? "Moderate crossing"
+          : "Co-orbital / drift";
+      box.innerHTML = `
+        <div class="detail-row"><span>Risk Tier</span><strong><span class="badge ${item._tier}">${item._tier}</span></strong></div>
+        <div class="detail-row"><span>Protected Asset</span><strong>${item.asset_name} (#${item.asset_norad_id})</strong></div>
+        <div class="detail-row"><span>Secondary / Debris</span><strong>${item.debris_name} (#${item.debris_norad_id})</strong></div>
+        <div class="detail-row"><span>Minimum Miss Distance</span><strong>${item.min_dist_km.toFixed(3)} km</strong></div>
+        <div class="detail-row"><span>Relative Speed at TCA</span><strong>${item.rel_speed_km_s.toFixed(3)} km/s (${speedTag})</strong></div>
+        <div class="detail-row"><span>TCA (UTC)</span><strong>${item.tca_utc}</strong></div>
+        <div class="detail-row"><span>Category</span><strong>${classifyCategory(item.debris_name)}</strong></div>
+      `;
+    }
+
+    function renderScatter(items, { h, m, l }) {
+      const svg = $("scatter");
+      const W = 680, H = 300, padL = 52, padR = 16, padT = 18, padB = 38;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      if (!items.length) {
+        svg.innerHTML = `<text x="${W/2}" y="${H/2}" fill="#8fa1be" text-anchor="middle" font-size="13">No events match current thresholds & filters</text>`;
+        return;
+      }
+
+      const times = items.map(a => Date.parse(a.tca_utc));
+      const minT = Math.min(...times);
+      const maxT = Math.max(...times);
+      const tSpan = Math.max(1, maxT - minT);
+      const maxD = Math.max(l, ...items.map(a => a.min_dist_km));
+
+      const xOf = (t) => padL + ((t - minT) / tSpan) * plotW;
+      const yOf = (d) => padT + plotH - (d / maxD) * plotH;
+
+      let out = "";
+      // Horizontal grid & threshold lines
+      const guide = (val, color, label) => {
+        if (val > maxD) return "";
+        const y = yOf(val);
+        return `
+          <line x1="${padL}" y1="${y}" x2="${W-padR}" y2="${y}" stroke="${color}" stroke-dasharray="4 4" stroke-opacity="0.7" />
+          <text x="${W-padR-4}" y="${y-4}" fill="${color}" font-size="10" text-anchor="end">${label} ${val} km</text>
+        `;
+      };
+      out += guide(h, "#ff4d5a", "HIGH");
+      out += guide(m, "#f59e0b", "MED");
+      out += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#25324d" />`;
+      out += `<line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#25324d" />`;
+
+      // Y ticks
+      [0, maxD / 2, maxD].forEach(v => {
+        const y = yOf(v);
+        out += `<text x="${padL-6}" y="${y+3}" fill="#8fa1be" font-size="10" text-anchor="end">${Math.round(v)}</text>`;
+      });
+
+      // X ticks
+      const fmt = (ms) => new Date(ms).toISOString().slice(11, 16) + "Z";
+      out += `<text x="${padL}" y="${H-14}" fill="#8fa1be" font-size="10">${fmt(minT)}</text>`;
+      out += `<text x="${W/2}" y="${H-14}" fill="#8fa1be" font-size="10" text-anchor="middle">${fmt(minT + tSpan/2)}</text>`;
+      out += `<text x="${W-padR}" y="${H-14}" fill="#8fa1be" font-size="10" text-anchor="end">${fmt(maxT)}</text>`;
+      out += `<text x="${padL + plotW/2}" y="${H-2}" fill="#8fa1be" font-size="10" text-anchor="middle">TCA (UTC)</text>`;
+
+      // Dots
+      items.forEach((a, idx) => {
+        const cx = xOf(Date.parse(a.tca_utc));
+        const cy = yOf(a.min_dist_km);
+        const col = speedColor(a.rel_speed_km_s);
+        const selected = eventKey(a) === state.selectedKey;
+        out += `<circle cx="${cx}" cy="${cy}" r="${selected ? 6.5 : 4.2}" fill="${col}" fill-opacity="${selected ? 1 : 0.78}" stroke="${selected ? '#ffffff' : '#0b101b'}" stroke-width="${selected ? 1.8 : 0.8}" data-idx="${idx}" style="cursor:pointer" />`;
+      });
+
+      svg.innerHTML = out;
+
+      const tip = $("tooltip");
+      svg.querySelectorAll("circle").forEach(c => {
+        c.addEventListener("mouseenter", (e) => {
+          const item = items[Number(c.dataset.idx)];
+          tip.style.display = "block";
+          tip.innerHTML = `<strong>${item.asset_name}</strong> vs <strong>${item.debris_name}</strong><br>${item.min_dist_km.toFixed(2)} km • ${item.rel_speed_km_s.toFixed(2)} km/s<br>${item.tca_utc}`;
+        });
+        c.addEventListener("mousemove", (e) => {
+          tip.style.left = (e.clientX + 12) + "px";
+          tip.style.top = (e.clientY + 12) + "px";
+        });
+        c.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+        c.addEventListener("click", () => {
+          const item = items[Number(c.dataset.idx)];
+          state.selectedKey = eventKey(item);
+          render();
+        });
+      });
+    }
+
+    function render(changedId) {
+      const th = getThresholds(changedId);
+      const assetFlt = $("flt-asset").value;
+      const typeFlt = $("flt-type").value;
+      const q = $("flt-search").value.trim().toLowerCase();
+      const sortBy = $("flt-sort").value;
+
+      const filtered = [];
+      for (const a of state.alerts) {
+        const d = a.min_dist_km;
+        let tier = null;
+        if (d < th.h) tier = "HIGH";
+        else if (d < th.m) tier = "MEDIUM";
+        else if (d <= th.l) tier = "LOW";
+        if (!tier) continue;
+
+        if (assetFlt !== "ALL" && a.asset_name !== assetFlt) continue;
+        if (typeFlt !== "ALL" && classifyCategory(a.debris_name) !== typeFlt) continue;
+        if (q) {
+          const hay = `${a.asset_name} ${a.debris_name} ${a.asset_norad_id} ${a.debris_norad_id}`.toLowerCase();
+          if (!hay.includes(q)) continue;
+        }
+        filtered.push({ ...a, _tier: tier });
+      }
+
+      filtered.sort((a, b) => {
+        if (sortBy === "SPEED") return b.rel_speed_km_s - a.rel_speed_km_s;
+        if (sortBy === "TCA") return Date.parse(a.tca_utc) - Date.parse(b.tca_utc);
+        return tierRank(a._tier) - tierRank(b._tier) || a.min_dist_km - b.min_dist_km;
+      });
+
+      const highCnt = filtered.filter(x => x._tier === "HIGH").length;
+      const medCnt = filtered.filter(x => x._tier === "MEDIUM").length;
+      const lowCnt = filtered.filter(x => x._tier === "LOW").length;
+      const tightest = filtered.length ? Math.min(...filtered.map(x => x.min_dist_km)).toFixed(2) + " km" : "—";
+      const maxSpd = filtered.length ? Math.max(...filtered.map(x => x.rel_speed_km_s)).toFixed(2) + " km/s" : "—";
+
+      $("kpi-pairs").textContent = state.stats.pairs_evaluated ?? "—";
+      $("kpi-errors").textContent = state.stats.sgp4_step_errors ?? "—";
+      $("kpi-total").textContent = filtered.length;
+      $("kpi-high").textContent = highCnt;
+      $("kpi-med").textContent = medCnt;
+      $("kpi-low").textContent = lowCnt;
+      $("kpi-min").textContent = tightest;
+      $("kpi-speed").textContent = maxSpd;
+      $("table-count").textContent = `${filtered.length} shown`;
+
+      const tbody = $("alert-tbody");
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="7" class="empty">No alerts match the current sliders or filters.</td></tr>`;
+      } else {
+        tbody.innerHTML = filtered.map((a, idx) => `
+          <tr class="${eventKey(a) === state.selectedKey ? 'selected' : ''}" data-idx="${idx}">
+            <td><span class="badge ${a._tier}">${a._tier}</span></td>
+            <td>${a.min_dist_km.toFixed(3)}</td>
+            <td><span class="speed-pill" style="color:${speedColor(a.rel_speed_km_s)}">${a.rel_speed_km_s.toFixed(3)}</span></td>
+            <td>${a.tca_utc}</td>
+            <td>${a.asset_name}</td>
+            <td>${a.debris_name}</td>
+            <td>${a.asset_norad_id} / ${a.debris_norad_id}</td>
+          </tr>
+        `).join("");
+
+        tbody.querySelectorAll("tr").forEach(row => {
+          row.addEventListener("click", () => {
+            const item = filtered[Number(row.dataset.idx)];
+            state.selectedKey = eventKey(item);
+            render();
+          });
+        });
+      }
+
+      const selectedItem = filtered.find(a => eventKey(a) === state.selectedKey) || filtered[0] || null;
+      if (selectedItem) state.selectedKey = eventKey(selectedItem);
+      renderInspector(selectedItem);
+      renderScatter(filtered, th);
+    }
+
+    ["rng-high", "rng-med", "rng-low", "flt-asset", "flt-type", "flt-search", "flt-sort"].forEach(id => {
+      $(id).addEventListener("input", () => render(id));
+    });
+
+    $("jsonFile").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          hydratePayload(parsed, file.name);
+        } catch (err) {
+          $("status").textContent = `Invalid JSON file: ${err.message}`;
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    fetch("../outputs/demo_24h.json")
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .then(data => hydratePayload(data, "../outputs/demo_24h.json"))
+      .catch(() => {
+        $("status").textContent = "Auto-load failed (serve via python -m http.server or use 'Load JSON Snapshot' above).";
+      });
+  </script>
+</body>
+</html>
