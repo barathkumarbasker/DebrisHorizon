@@ -22,6 +22,7 @@
     body {
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       background: var(--bg);
+      padding: 12px 16px;
       color: var(--text);
       line-height: 1.4;
       padding: 18px;
@@ -32,8 +33,8 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 16px;
-      padding-bottom: 12px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
     }
     header h1 { font-size: 1.25rem; letter-spacing: 0.3px; }
@@ -56,17 +57,17 @@
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-      gap: 10px;
-      margin-bottom: 16px;
+      gap: 8px;
+      margin-bottom: 10px;
     }
     .kpi {
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 12px 14px;
+      padding: 8px 12px;
     }
     .kpi .label { color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.6px; }
-    .kpi .val { font-size: 1.35rem; font-weight: 700; margin-top: 4px; }
+    .kpi .val { font-size: 1.15rem; font-weight: 700; margin-top: 4px; }
     .kpi.high .val { color: var(--high); }
     .kpi.med .val { color: var(--med); }
     .kpi.low .val { color: var(--low); }
@@ -75,11 +76,11 @@
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 14px;
-      margin-bottom: 16px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
+      gap: 10px;
     }
     .ctrl label {
       display: flex;
@@ -112,7 +113,7 @@
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 14px;
+      padding: 10px 12px;
     }
     .card h2 {
       font-size: 0.92rem;
@@ -124,7 +125,7 @@
     }
     .legend { font-size: 0.72rem; color: var(--muted); font-weight: 400; }
 
-    #scatter-wrap { position: relative; width: 100%; height: 310px; }
+    #scatter-wrap { position: relative; width: 100%; height: 245px; }
     svg#scatter { width: 100%; height: 100%; display: block; background: #0e1525; border-radius: 8px; }
     .tooltip {
       position: fixed;
@@ -204,10 +205,14 @@
       <h1>Project DebrisHorizon — Conjunction &amp; Risk Radar</h1>
       <p>Offline SGP4 screening dashboard • Live miss-distance thresholds &amp; kinetic-energy context</p>
     </div>
-    <label class="file-btn">
-      Load JSON Snapshot
-      <input type="file" id="jsonFile" accept=".json,application/json" />
-    </label>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" id="btn-export-csv" class="file-btn">Export CSV</button>
+        <button type="button" id="btn-export-json" class="file-btn">Export JSON</button>
+        <label class="file-btn">
+        Load JSON Snapshot
+        <input type="file" id="jsonFile" accept=".json,application/json" />
+        </label>
+    </div>
   </header>
 
   <section class="kpi-grid">
@@ -220,6 +225,12 @@
     <div class="kpi"><div class="label">Tightest Pass</div><div class="val" id="kpi-min">—</div></div>
     <div class="kpi"><div class="label">Max Rel Speed</div><div class="val" id="kpi-speed">—</div></div>
   </section>
+
+  <div id="tier-bar" style="display:flex;height:8px;border-radius:999px;overflow:hidden;background:#182238;margin-bottom:12px;">
+    <div id="bar-high" style="background:var(--high);width:0%;transition:width 0.2s;"></div>
+    <div id="bar-med" style="background:var(--med);width:0%;transition:width 0.2s;"></div>
+    <div id="bar-low" style="background:var(--low);width:0%;transition:width 0.2s;"></div>
+  </div>
 
   <section class="controls">
     <div class="ctrl">
@@ -264,12 +275,15 @@
 
   <section class="main-grid">
     <div class="card">
-      <h2>
-        TCA vs. Miss Distance (km)
-        <span class="legend">Color: blue &lt;3 • amber 3–10 • red &ge;10 km/s</span>
-      </h2>
+        <h2>
+            TCA vs. Miss Distance (km)
+            <span class="legend" style="display:flex;align-items:center;gap:10px;">
+                <span>blue &lt;3 • amber 3–10 • red &ge;10 km/s</span>
+                <button type="button" id="btn-scale" class="file-btn" style="padding:3px 8px;font-size:0.72rem;">Scale: Linear</button>
+            </span>
+        </h2>
       <div id="scatter-wrap">
-        <svg id="scatter" viewBox="0 0 680 300" preserveAspectRatio="xMidYMid meet"></svg>
+        <svg id="scatter" viewBox="0 0 680 260" preserveAspectRatio="xMidYMid meet"></svg>
       </div>
       <div id="status">Loading ../outputs/demo_24h.json ...</div>
     </div>
@@ -305,14 +319,18 @@
   <div class="tooltip" id="tooltip"></div>
 
   <script>
-    const state = {
-      raw: null,
-      alerts: [],
-      stats: {},
-      selectedKey: null,
-    };
 
     const $ = (id) => document.getElementById(id);
+    // Inside state:
+    const state = {
+    raw: null,
+    alerts: [],
+    stats: {},
+    selectedKey: null,
+    scaleMode: "linear",
+    };
+
+    
 
     function classifyCategory(name) {
       const n = (name || "").toUpperCase();
@@ -402,82 +420,88 @@
     }
 
     function renderScatter(items, { h, m, l }) {
-      const svg = $("scatter");
-      const W = 680, H = 300, padL = 52, padR = 16, padT = 18, padB = 38;
-      const plotW = W - padL - padR;
-      const plotH = H - padT - padB;
+        const svg = $("scatter");
+        const W = 680, H = 260, padL = 52, padR = 16, padT = 18, padB = 34;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
 
-      if (!items.length) {
-        svg.innerHTML = `<text x="${W/2}" y="${H/2}" fill="#8fa1be" text-anchor="middle" font-size="13">No events match current thresholds & filters</text>`;
-        return;
-      }
+        if (!items.length) {
+            svg.innerHTML = `<text x="${W/2}" y="${H/2}" fill="#8fa1be" text-anchor="middle" font-size="13">No events match current thresholds & filters</text>`;
+            return;
+        }
 
-      const times = items.map(a => Date.parse(a.tca_utc));
-      const minT = Math.min(...times);
-      const maxT = Math.max(...times);
-      const tSpan = Math.max(1, maxT - minT);
-      const maxD = Math.max(l, ...items.map(a => a.min_dist_km));
+        const times = items.map(a => Date.parse(a.tca_utc));
+        const minT = Math.min(...times);
+        const maxT = Math.max(...times);
+        const tSpan = Math.max(1, maxT - minT);
+        const maxD = Math.max(l, ...items.map(a => a.min_dist_km));
+        const isLog = state.scaleMode === "log";
 
-      const xOf = (t) => padL + ((t - minT) / tSpan) * plotW;
-      const yOf = (d) => padT + plotH - (d / maxD) * plotH;
+        const yOf = (d) => {
+            const safeD = Math.max(1, d);
+            const norm = isLog
+            ? (Math.log10(safeD) - Math.log10(1)) / Math.max(0.001, Math.log10(maxD))
+            : d / maxD;
+            const usableH = plotH - 8;
+            return padT + usableH - norm * usableH;
+        };
 
-      let out = "";
-      // Horizontal grid & threshold lines
-      const guide = (val, color, label) => {
-        if (val > maxD) return "";
-        const y = yOf(val);
-        return `
-          <line x1="${padL}" y1="${y}" x2="${W-padR}" y2="${y}" stroke="${color}" stroke-dasharray="4 4" stroke-opacity="0.7" />
-          <text x="${W-padR-4}" y="${y-4}" fill="${color}" font-size="10" text-anchor="end">${label} ${val} km</text>
-        `;
-      };
-      out += guide(h, "#ff4d5a", "HIGH");
-      out += guide(m, "#f59e0b", "MED");
-      out += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#25324d" />`;
-      out += `<line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#25324d" />`;
+        const xOf = (t) => padL + ((t - minT) / tSpan) * plotW;
 
-      // Y ticks
-      [0, maxD / 2, maxD].forEach(v => {
-        const y = yOf(v);
-        out += `<text x="${padL-6}" y="${y+3}" fill="#8fa1be" font-size="10" text-anchor="end">${Math.round(v)}</text>`;
-      });
+        let out = "";
+        const guide = (val, color, label) => {
+            if (val > maxD) return "";
+            const y = yOf(val);
+            return `
+            <line x1="${padL}" y1="${y}" x2="${W-padR}" y2="${y}" stroke="${color}" stroke-dasharray="4 4" stroke-opacity="0.8" />
+            <text x="${W-padR-4}" y="${Math.max(padT + 10, y - 4)}" fill="${color}" font-size="10" text-anchor="end">${label} ${val} km</text>
+            `;
+        };
+        out += guide(h, "#ff4d5a", "HIGH");
+        out += guide(m, "#f59e0b", "MED");
+        out += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#25324d" />`;
+        out += `<line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#25324d" />`;
 
-      // X ticks
-      const fmt = (ms) => new Date(ms).toISOString().slice(11, 16) + "Z";
-      out += `<text x="${padL}" y="${H-14}" fill="#8fa1be" font-size="10">${fmt(minT)}</text>`;
-      out += `<text x="${W/2}" y="${H-14}" fill="#8fa1be" font-size="10" text-anchor="middle">${fmt(minT + tSpan/2)}</text>`;
-      out += `<text x="${W-padR}" y="${H-14}" fill="#8fa1be" font-size="10" text-anchor="end">${fmt(maxT)}</text>`;
-      out += `<text x="${padL + plotW/2}" y="${H-2}" fill="#8fa1be" font-size="10" text-anchor="middle">TCA (UTC)</text>`;
-
-      // Dots
-      items.forEach((a, idx) => {
-        const cx = xOf(Date.parse(a.tca_utc));
-        const cy = yOf(a.min_dist_km);
-        const col = speedColor(a.rel_speed_km_s);
-        const selected = eventKey(a) === state.selectedKey;
-        out += `<circle cx="${cx}" cy="${cy}" r="${selected ? 6.5 : 4.2}" fill="${col}" fill-opacity="${selected ? 1 : 0.78}" stroke="${selected ? '#ffffff' : '#0b101b'}" stroke-width="${selected ? 1.8 : 0.8}" data-idx="${idx}" style="cursor:pointer" />`;
-      });
-
-      svg.innerHTML = out;
-
-      const tip = $("tooltip");
-      svg.querySelectorAll("circle").forEach(c => {
-        c.addEventListener("mouseenter", (e) => {
-          const item = items[Number(c.dataset.idx)];
-          tip.style.display = "block";
-          tip.innerHTML = `<strong>${item.asset_name}</strong> vs <strong>${item.debris_name}</strong><br>${item.min_dist_km.toFixed(2)} km • ${item.rel_speed_km_s.toFixed(2)} km/s<br>${item.tca_utc}`;
+        const yTicks = isLog ? [10, 50, 250, Math.round(maxD)] : [0, Math.round(maxD / 2), Math.round(maxD)];
+        [...new Set(yTicks.filter(v => v <= maxD))].forEach(v => {
+            const y = yOf(v);
+            out += `<text x="${padL-6}" y="${y+3}" fill="#8fa1be" font-size="10" text-anchor="end">${v}</text>`;
         });
-        c.addEventListener("mousemove", (e) => {
-          tip.style.left = (e.clientX + 12) + "px";
-          tip.style.top = (e.clientY + 12) + "px";
+
+        const fmt = (ms) => new Date(ms).toISOString().slice(11, 16) + "Z";
+        out += `<text x="${padL}" y="${H-14}" fill="#8fa1be" font-size="10">${fmt(minT)}</text>`;
+        out += `<text x="${W/2}" y="${H-14}" fill="#8fa1be" font-size="10" text-anchor="middle">${fmt(minT + tSpan/2)}</text>`;
+        out += `<text x="${W-padR}" y="${H-14}" fill="#8fa1be" font-size="10" text-anchor="end">${fmt(maxT)}</text>`;
+        out += `<text x="${padL + plotW/2}" y="${H-2}" fill="#8fa1be" font-size="10" text-anchor="middle">TCA (UTC)</text>`;
+
+        items.forEach((a, idx) => {
+            const cx = xOf(Date.parse(a.tca_utc));
+            const cy = yOf(a.min_dist_km);
+            const col = speedColor(a.rel_speed_km_s);
+            const selected = eventKey(a) === state.selectedKey;
+            out += `<circle cx="${cx}" cy="${cy}" r="${selected ? 6.5 : 4.2}" fill="${col}" fill-opacity="${selected ? 1 : 0.78}" stroke="${selected ? '#ffffff' : '#0b101b'}" stroke-width="${selected ? 1.8 : 0.8}" data-idx="${idx}" style="cursor:pointer" />`;
         });
-        c.addEventListener("mouseleave", () => { tip.style.display = "none"; });
-        c.addEventListener("click", () => {
-          const item = items[Number(c.dataset.idx)];
-          state.selectedKey = eventKey(item);
-          render();
+
+        svg.innerHTML = out;
+
+        const tip = $("tooltip");
+        svg.querySelectorAll("circle").forEach(c => {
+            c.addEventListener("mouseenter", () => {
+            const item = items[Number(c.dataset.idx)];
+            tip.style.display = "block";
+            tip.innerHTML = `<strong>${item.asset_name}</strong> vs <strong>${item.debris_name}</strong><br>${item.min_dist_km.toFixed(2)} km • ${item.rel_speed_km_s.toFixed(2)} km/s<br>${item.tca_utc}`;
+            });
+            c.addEventListener("mousemove", (e) => {
+            tip.style.left = (e.clientX + 12) + "px";
+            tip.style.top = (e.clientY + 12) + "px";
+            });
+            c.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+            c.addEventListener("click", () => {
+            const item = items[Number(c.dataset.idx)];
+            state.selectedKey = eventKey(item);
+            render();
+            });
         });
-      });
     }
 
     function render(changedId) {
@@ -527,6 +551,12 @@
       $("kpi-speed").textContent = maxSpd;
       $("table-count").textContent = `${filtered.length} shown`;
 
+      state.lastFiltered = filtered;
+      const total = Math.max(1, filtered.length);
+      $("bar-high").style.width = `${(highCnt / total) * 100}%`;
+      $("bar-med").style.width = `${(medCnt / total) * 100}%`;
+      $("bar-low").style.width = `${(lowCnt / total) * 100}%`;
+
       const tbody = $("alert-tbody");
       if (!filtered.length) {
         tbody.innerHTML = `<tr><td colspan="7" class="empty">No alerts match the current sliders or filters.</td></tr>`;
@@ -557,6 +587,37 @@
       renderInspector(selectedItem);
       renderScatter(filtered, th);
     }
+
+    //
+    function downloadFile(name, content, mime) {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([content], { type: mime }));
+        a.download = name;
+        a.click();
+        URL.revokeObjectURL(a.href);
+    }
+
+    $("btn-export-json").addEventListener("click", () => {
+    const rows = (state.lastFiltered || []).map(({ _tier, ...rest }) => ({ ...rest, risk_tier: _tier }));
+    downloadFile("debrishorizon_filtered.json", JSON.stringify({ alerts: rows }, null, 2), "application/json");
+    });
+
+    $("btn-export-csv").addEventListener("click", () => {
+    const rows = state.lastFiltered || [];
+    const header = "risk_tier,min_dist_km,rel_speed_km_s,tca_utc,asset_name,asset_norad_id,debris_name,debris_norad_id";
+    const lines = rows.map(r =>
+        `${r._tier},${r.min_dist_km},${r.rel_speed_km_s},${r.tca_utc},"${r.asset_name}",${r.asset_norad_id},"${r.debris_name}",${r.debris_norad_id}`
+    );
+    downloadFile("debrishorizon_filtered.csv", [header, ...lines].join("\n"), "text/csv");
+    }); 
+//
+    
+    // With your other event listeners:
+    $("btn-scale").addEventListener("click", () => {
+    state.scaleMode = state.scaleMode === "linear" ? "log" : "linear";
+    $("btn-scale").textContent = `Scale: ${state.scaleMode === "linear" ? "Linear" : "Log"}`;
+    render();
+    });
 
     ["rng-high", "rng-med", "rng-low", "flt-asset", "flt-type", "flt-search", "flt-sort"].forEach(id => {
       $(id).addEventListener("input", () => render(id));
