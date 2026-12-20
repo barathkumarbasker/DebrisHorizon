@@ -1084,8 +1084,11 @@
       buildGlobeOrbits(state.lastFiltered || []);
     });
 
+    const GLOBE_SPEEDS = [0.25, 0.5, 1, 2, 3];
+
     $("btn-globe-speed").addEventListener("click", () => {
-      globe.speedMult = globe.speedMult === 1 ? 3 : 1;
+      const idx = GLOBE_SPEEDS.indexOf(globe.speedMult);
+      globe.speedMult = GLOBE_SPEEDS[(idx + 1) % GLOBE_SPEEDS.length];
       $("btn-globe-speed").textContent = `Speed: ${globe.speedMult}x`;
     });
 
@@ -1098,6 +1101,8 @@
       globe.yaw = 0.65;
       globe.pitch = 0.32;
       globe.zoom = 1.0;
+      globe.speedMult = 1;
+    $("btn-globe-speed").textContent = "Speed: 1x";
     });
 
     requestAnimationFrame(drawGlobeFrame);
