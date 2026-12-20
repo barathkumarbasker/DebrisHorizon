@@ -296,6 +296,25 @@
     </div>
   </section>
 
+  <section class="card" style="margin-bottom: 10px;">
+    <h2>
+      3D Orbital Conjunction Globe
+      <span class="legend">Drag to rotate • Scroll to zoom • Illustrative orbits from active filters</span>
+      <span style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <button type="button" id="btn-globe-scope" class="file-btn" style="padding:3px 8px;font-size:0.72rem;">Scope: All Filtered</button>
+        <button type="button" id="btn-globe-speed" class="file-btn" style="padding:3px 8px;font-size:0.72rem;">Speed: 1x</button>
+        <button type="button" id="btn-globe-play" class="file-btn" style="padding:3px 8px;font-size:0.72rem;">Pause</button>
+        <button type="button" id="btn-globe-reset" class="file-btn" style="padding:3px 8px;font-size:0.72rem;">Reset View</button>
+      </span>
+    </h2>
+    <div style="position:relative;width:100%;height:320px;background:#070b14;border-radius:8px;overflow:hidden;border:1px solid var(--border);">
+      <div id="globe-hud" style="position:absolute;top:10px;left:10px;z-index:2;pointer-events:none;background:rgba(11,16,27,0.82);border:1px solid var(--border);border-radius:6px;padding:5px 9px;font-size:0.74rem;color:var(--text);">
+        Selected: —
+      </div>
+      <canvas id="globe" style="width:100%;height:100%;display:block;cursor:grab;touch-action:none;"></canvas>
+    </div>
+  </section>
+
   <section class="card">
     <h2>Conjunction Alerts <span class="legend" id="table-count">0 shown</span></h2>
     <div class="table-wrap">
@@ -586,6 +605,7 @@
       if (selectedItem) state.selectedKey = eventKey(selectedItem);
       renderInspector(selectedItem);
       renderScatter(filtered, th);
+      buildGlobeOrbits(filtered);
     }
 
     //
@@ -637,6 +657,451 @@
       };
       reader.readAsText(file);
     });
+
+    // --- 3D Rotatable Orbital Globe (Pure Canvas, Zero Dependencies) ---
+    const globe = {
+      canvas: $("globe"),
+      ctx: $("globe").getContext("2d"),
+      yaw: 0.65,
+      pitch: 0.32,
+      zoom: 1.0,
+      dragging: false,
+      moved: false,
+      lastX: 0,
+      lastY: 0,
+      playing: true,
+      speedMult: 1,
+      scope: "ALL", // "ALL" | "RISK"
+      t: 0,
+      orbits: [],
+      hitTargets: [],
+      selectedPair: null,
+      stars: Array.from({ length: 64 }, (_, i) => ({
+        x: ((Math.sin(i * 91.7) * 43758.5453) % 1 + 1) % 1,
+        y: ((Math.sin(i * 37.3 + 11) * 19341.23) % 1 + 1) % 1,
+        r: 0.6 + (i % 3) * 0.45,
+        a: 0.25 + ((i * 19) % 55) / 100,
+      })),
+    };
+
+    function globeSeed(id, salt = 1) {
+      const raw = Math.sin((Number(id) || 1) * 12.9898 + salt * 78.233) * 43758.5453;
+      return raw - Math.floor(raw);
+    }
+
+    function escapeGlobeText(val) {
+      return String(val ?? "").replace(/[&<>"']/g, (c) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+      }[c]));
+    }
+
+    function projectGlobe(x, y, z, cx, cy, scale) {
+      const cosY = Math.cos(globe.yaw), sinY = Math.sin(globe.yaw);
+      const x1 = x * cosY - z * sinY;
+      const z1 = x * sinY + z * cosY;
+
+      const cosX = Math.cos(globe.pitch), sinX = Math.sin(globe.pitch);
+      const y2 = y * cosX - z1 * sinX;
+      const z2 = y * sinX + z1 * cosX;
+
+      const persp = 3.4 / (3.4 + z2);
+      return {
+        sx: cx + x1 * scale * persp,
+        sy: cy - y2 * scale * persp,
+        z: z2,
+        persp,
+      };
+    }
+
+    function globeOrbitPoint(o, angle) {
+      const x0 = o.radius * Math.cos(angle);
+      const z0 = o.radius * Math.sin(angle);
+      const y1 = z0 * Math.sin(o.inc);
+      const z1 = z0 * Math.cos(o.inc);
+      const cosR = Math.cos(o.raan), sinR = Math.sin(o.raan);
+      return {
+        x: x0 * cosR - z1 * sinR,
+        y: y1,
+        z: x0 * sinR + z1 * cosR,
+      };
+    }
+
+    function drawSatGlyph(ctx, x, y, color, active) {
+      const s = active ? 1.35 : 1.0;
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.fillStyle = color;
+      ctx.fillRect(-7.5 * s, -2 * s, 4.8 * s, 4 * s);
+      ctx.fillRect(2.7 * s, -2 * s, 4.8 * s, 4 * s);
+      ctx.fillStyle = "#f8fafc";
+      ctx.fillRect(-2.2 * s, -2.6 * s, 4.4 * s, 5.2 * s);
+      ctx.restore();
+    }
+
+    function buildGlobeOrbits(items) {
+      const source = globe.scope === "RISK"
+        ? items.filter((a) => a._tier === "HIGH" || a._tier === "MEDIUM")
+        : items;
+      const listSource = source.length ? source : items;
+
+      const selectedItem = items.find((a) => eventKey(a) === state.selectedKey) || listSource[0] || null;
+      globe.selectedPair = selectedItem
+        ? {
+            key: eventKey(selectedItem),
+            assetId: selectedItem.asset_norad_id,
+            debrisId: selectedItem.debris_norad_id,
+            label: `${selectedItem.asset_name} vs ${selectedItem.debris_name} • ${Number(selectedItem.min_dist_km).toFixed(1)} km`,
+          }
+        : null;
+
+      $("globe-hud").textContent = globe.selectedPair
+        ? `Selected: ${globe.selectedPair.label}`
+        : "Selected: none in current filter";
+
+      const seenAssets = new Map();
+      const orbits = [];
+      const capped = listSource.slice(0, 55);
+
+      capped.forEach((a) => {
+        const key = eventKey(a);
+        const isSelected = key === state.selectedKey;
+        const tierColor = a._tier === "HIGH" ? "#ff4d5a" : a._tier === "MEDIUM" ? "#f59e0b" : "#38bdf8";
+
+        if (!seenAssets.has(a.asset_norad_id)) {
+          seenAssets.set(a.asset_norad_id, true);
+          orbits.push({
+            kind: "asset",
+            key,
+            item: a,
+            name: a.asset_name,
+            noradId: a.asset_norad_id,
+            radius: 1.15 + globeSeed(a.asset_norad_id, 3) * 0.14,
+            inc: 0.25 + globeSeed(a.asset_norad_id, 1) * 1.1,
+            raan: globeSeed(a.asset_norad_id, 2) * Math.PI * 2,
+            speed: 0.42 + globeSeed(a.asset_norad_id, 4) * 0.22,
+            phase: globeSeed(a.asset_norad_id, 5) * Math.PI * 2,
+            color: "#60a5fa",
+            selected: isSelected,
+          });
+        }
+
+        orbits.push({
+          kind: "debris",
+          key,
+          item: a,
+          name: a.debris_name,
+          noradId: a.debris_norad_id,
+          radius: 1.13 + Math.min(0.42, (Number(a.min_dist_km) || 100) / 2500),
+          inc: 0.15 + globeSeed(a.debris_norad_id, 11) * 1.35,
+          raan: globeSeed(a.debris_norad_id, 12) * Math.PI * 2,
+          speed: 0.52 + Math.min(1.15, (Number(a.rel_speed_km_s) || 5) / 14),
+          phase: globeSeed(a.debris_norad_id, 15) * Math.PI * 2,
+          color: tierColor,
+          selected: isSelected,
+        });
+      });
+
+      globe.orbits = orbits;
+    }
+
+    function drawGlobeFrame() {
+      const canvas = globe.canvas;
+      const dpr = window.devicePixelRatio || 1;
+      const rect = canvas.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        const targetW = Math.round(rect.width * dpr);
+        const targetH = Math.round(rect.height * dpr);
+        if (canvas.width !== targetW || canvas.height !== targetH) {
+          canvas.width = targetW;
+          canvas.height = targetH;
+        }
+      }
+
+      const ctx = globe.ctx;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const W = rect.width, H = rect.height;
+      const cx = W / 2, cy = H / 2;
+      const R = Math.min(W, H) * 0.33 * globe.zoom;
+
+      ctx.clearRect(0, 0, W, H);
+
+      // Ambient starfield
+      globe.stars.forEach((s) => {
+        ctx.fillStyle = `rgba(226, 237, 247, ${s.a})`;
+        ctx.beginPath();
+        ctx.arc(s.x * W, s.y * H, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      // Atmosphere glow
+      const halo = ctx.createRadialGradient(cx, cy, R * 0.8, cx, cy, R * 1.32);
+      halo.addColorStop(0, "rgba(56, 189, 248, 0.18)");
+      halo.addColorStop(1, "rgba(7, 11, 20, 0)");
+      ctx.fillStyle = halo;
+      ctx.beginPath();
+      ctx.arc(cx, cy, R * 1.32, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Earth body + subtle terminator shading
+      const earthGrad = ctx.createRadialGradient(cx - R * 0.35, cy - R * 0.35, R * 0.08, cx, cy, R);
+      earthGrad.addColorStop(0, "#23436e");
+      earthGrad.addColorStop(0.65, "#112038");
+      earthGrad.addColorStop(1, "#070c17");
+      ctx.fillStyle = earthGrad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, R, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = "rgba(96, 165, 250, 0.42)";
+      ctx.lineWidth = 1.1;
+      ctx.stroke();
+
+      // Latitude / longitude grid
+      ctx.strokeStyle = "rgba(143, 161, 190, 0.17)";
+      ctx.lineWidth = 0.8;
+      for (let lat = -60; lat <= 60; lat += 30) {
+        const phi = (lat * Math.PI) / 180;
+        const ry = Math.sin(phi), rr = Math.cos(phi);
+        ctx.beginPath();
+        let active = false;
+        for (let deg = 0; deg <= 360; deg += 10) {
+          const th = (deg * Math.PI) / 180;
+          const p = projectGlobe(rr * Math.cos(th), ry, rr * Math.sin(th), cx, cy, R);
+          if (p.z < 0.08) {
+            if (!active) { ctx.moveTo(p.sx, p.sy); active = true; }
+            else ctx.lineTo(p.sx, p.sy);
+          } else active = false;
+        }
+        ctx.stroke();
+      }
+      for (let lon = 0; lon < 180; lon += 30) {
+        const th = (lon * Math.PI) / 180;
+        ctx.beginPath();
+        let active = false;
+        for (let deg = 0; deg <= 360; deg += 10) {
+          const phi = (deg * Math.PI) / 180;
+          const p = projectGlobe(Math.cos(phi) * Math.cos(th), Math.sin(phi), Math.cos(phi) * Math.sin(th), cx, cy, R);
+          if (p.z < 0.08) {
+            if (!active) { ctx.moveTo(p.sx, p.sy); active = true; }
+            else ctx.lineTo(p.sx, p.sy);
+          } else active = false;
+        }
+        ctx.stroke();
+      }
+
+      // Orbit rings for selected pair + subtle asset rings
+      globe.orbits.forEach((o) => {
+        if (!o.selected && o.kind !== "asset") return;
+        ctx.strokeStyle = o.selected ? o.color : "rgba(96, 165, 250, 0.18)";
+        ctx.lineWidth = o.selected ? 1.5 : 0.75;
+        ctx.beginPath();
+        for (let i = 0; i <= 64; i++) {
+          const ang = (i / 64) * Math.PI * 2;
+          const pt = globeOrbitPoint(o, ang);
+          const p = projectGlobe(pt.x, pt.y, pt.z, cx, cy, R);
+          if (i === 0) ctx.moveTo(p.sx, p.sy);
+          else ctx.lineTo(p.sx, p.sy);
+        }
+        ctx.stroke();
+      });
+
+      // Compute current positions + fading motion trails
+      const sprites = [];
+      let selAssetProj = null;
+      let selDebrisProj = null;
+      let selBridgeColor = "#ff4d5a";
+
+      globe.orbits.forEach((o) => {
+        const headAngle = o.phase + globe.t * o.speed;
+        const headPt = globeOrbitPoint(o, headAngle);
+        const headProj = projectGlobe(headPt.x, headPt.y, headPt.z, cx, cy, R);
+
+        // 5-segment fading tail
+        const trailSteps = o.selected ? 8 : 5;
+        for (let s = 1; s <= trailSteps; s++) {
+          const a0 = headAngle - (s - 1) * 0.075;
+          const a1 = headAngle - s * 0.075;
+          const p0 = projectGlobe(...Object.values(globeOrbitPoint(o, a0)), cx, cy, R);
+          const p1 = projectGlobe(...Object.values(globeOrbitPoint(o, a1)), cx, cy, R);
+          const alpha = (1 - s / (trailSteps + 1)) * (o.selected ? 0.75 : 0.35);
+          ctx.strokeStyle = o.color;
+          ctx.globalAlpha = alpha;
+          ctx.lineWidth = o.selected ? 2.0 : 1.1;
+          ctx.beginPath();
+          ctx.moveTo(p0.sx, p0.sy);
+          ctx.lineTo(p1.sx, p1.sy);
+          ctx.stroke();
+        }
+        ctx.globalAlpha = 1;
+
+        if (globe.selectedPair && o.key === globe.selectedPair.key) {
+          if (o.kind === "asset") selAssetProj = headProj;
+          if (o.kind === "debris") {
+            selDebrisProj = headProj;
+            selBridgeColor = o.color;
+          }
+        }
+
+        sprites.push({ o, p: headProj });
+      });
+
+      // Conjunction bridge when both selected objects are on the front hemisphere
+      if (selAssetProj && selDebrisProj && selAssetProj.z < 0.35 && selDebrisProj.z < 0.35) {
+        ctx.save();
+        ctx.setLineDash([5, 4]);
+        ctx.strokeStyle = selBridgeColor;
+        ctx.shadowColor = selBridgeColor;
+        ctx.shadowBlur = 10;
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.moveTo(selAssetProj.sx, selAssetProj.sy);
+        ctx.lineTo(selDebrisProj.sx, selDebrisProj.sy);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Painter's algorithm sort + hit-target recording
+      sprites.sort((a, b) => b.p.z - a.p.z);
+      const nextHits = [];
+
+      sprites.forEach(({ o, p }) => {
+        const distCenter = Math.hypot(p.sx - cx, p.sy - cy);
+        const occluded = p.z > 0 && distCenter < R * 0.96;
+        if (occluded) return;
+
+        if (o.selected) {
+          const pulse = 8 + Math.sin(globe.t * 5) * 3.5;
+          ctx.strokeStyle = o.color;
+          ctx.lineWidth = 1.4;
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, pulse, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        if (o.kind === "asset") {
+          drawSatGlyph(ctx, p.sx, p.sy, o.selected ? "#93c5fd" : "#60a5fa", o.selected);
+          nextHits.push({ sx: p.sx, sy: p.sy, radius: 12, o });
+        } else {
+          ctx.fillStyle = o.color;
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, o.selected ? 4.8 : 3.0, 0, Math.PI * 2);
+          ctx.fill();
+          if (o.selected) {
+            ctx.strokeStyle = "#ffffff";
+            ctx.lineWidth = 1.4;
+            ctx.stroke();
+          }
+          nextHits.push({ sx: p.sx, sy: p.sy, radius: 10, o });
+        }
+      });
+
+      globe.hitTargets = nextHits;
+
+      if (globe.playing) {
+        globe.t += 0.012 * globe.speedMult;
+        if (!globe.dragging) globe.yaw += 0.0022 * globe.speedMult;
+      }
+      requestAnimationFrame(drawGlobeFrame);
+    }
+
+    function findGlobeHit(clientX, clientY) {
+      const rect = globe.canvas.getBoundingClientRect();
+      const x = clientX - rect.left;
+      const y = clientY - rect.top;
+      let best = null;
+      let bestDist = Infinity;
+      for (let i = globe.hitTargets.length - 1; i >= 0; i--) {
+        const h = globe.hitTargets[i];
+        const d = Math.hypot(x - h.sx, y - h.sy);
+        if (d <= h.radius && d < bestDist) {
+          best = h.o;
+          bestDist = d;
+        }
+      }
+      return best;
+    }
+
+    globe.canvas.addEventListener("pointerdown", (e) => {
+      globe.dragging = true;
+      globe.moved = false;
+      globe.lastX = e.clientX;
+      globe.lastY = e.clientY;
+      globe.canvas.style.cursor = "grabbing";
+      globe.canvas.setPointerCapture(e.pointerId);
+    });
+
+    globe.canvas.addEventListener("pointermove", (e) => {
+      if (globe.dragging) {
+        const dx = e.clientX - globe.lastX;
+        const dy = e.clientY - globe.lastY;
+        if (Math.abs(dx) + Math.abs(dy) > 3) globe.moved = true;
+        globe.lastX = e.clientX;
+        globe.lastY = e.clientY;
+        globe.yaw += dx * 0.008;
+        globe.pitch = Math.max(-1.25, Math.min(1.25, globe.pitch + dy * 0.008));
+        return;
+      }
+      const hit = findGlobeHit(e.clientX, e.clientY);
+      const tip = $("tooltip");
+      if (hit) {
+        globe.canvas.style.cursor = "pointer";
+        tip.style.display = "block";
+        tip.innerHTML =
+          `<strong>${hit.kind === "asset" ? "Asset" : "Debris"}: ${escapeGlobeText(hit.name)}</strong> (#${escapeGlobeText(hit.noradId)})<br>` +
+          `${Number(hit.item.min_dist_km).toFixed(2)} km • ${Number(hit.item.rel_speed_km_s).toFixed(2)} km/s • ${hit.item._tier}`;
+        tip.style.left = (e.clientX + 12) + "px";
+        tip.style.top = (e.clientY + 12) + "px";
+      } else {
+        globe.canvas.style.cursor = "grab";
+        tip.style.display = "none";
+      }
+    });
+
+    globe.canvas.addEventListener("pointerup", (e) => {
+      const wasClick = globe.dragging && !globe.moved;
+      globe.dragging = false;
+      globe.canvas.style.cursor = "grab";
+      if (wasClick) {
+        const hit = findGlobeHit(e.clientX, e.clientY);
+        if (hit) {
+          state.selectedKey = hit.key;
+          render();
+        }
+      }
+    });
+
+    globe.canvas.addEventListener("pointerleave", () => {
+      $("tooltip").style.display = "none";
+    });
+
+    globe.canvas.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      globe.zoom = Math.max(0.72, Math.min(1.85, globe.zoom - Math.sign(e.deltaY) * 0.08));
+    }, { passive: false });
+
+    $("btn-globe-scope").addEventListener("click", () => {
+      globe.scope = globe.scope === "ALL" ? "RISK" : "ALL";
+      $("btn-globe-scope").textContent = globe.scope === "ALL" ? "Scope: All Filtered" : "Scope: High/Med";
+      buildGlobeOrbits(state.lastFiltered || []);
+    });
+
+    $("btn-globe-speed").addEventListener("click", () => {
+      globe.speedMult = globe.speedMult === 1 ? 3 : 1;
+      $("btn-globe-speed").textContent = `Speed: ${globe.speedMult}x`;
+    });
+
+    $("btn-globe-play").addEventListener("click", () => {
+      globe.playing = !globe.playing;
+      $("btn-globe-play").textContent = globe.playing ? "Pause" : "Play";
+    });
+
+    $("btn-globe-reset").addEventListener("click", () => {
+      globe.yaw = 0.65;
+      globe.pitch = 0.32;
+      globe.zoom = 1.0;
+    });
+
+    requestAnimationFrame(drawGlobeFrame);
+
 
     fetch("../outputs/demo_24h.json")
       .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
